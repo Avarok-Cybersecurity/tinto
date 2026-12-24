@@ -1,21 +1,12 @@
-# site/build.mjs reads this file (GeoHarness does not). Values the template cannot derive.
+# GeoHarness reads this file for its project generator (adapter project). Values the template cannot derive.
 contact = "contact@avarok.net"
 docsDirs = ["docs", "docs/design", "docs/compat"]
 docsDescription = "The {name} documentation: item-by-item compatibility with {replaces.name} {replaces.version}, design notes, the proof plan and the benchmark method."
 homeCards = ["How it works", "What this does not prove"]
 
-[replaces]
-name = "colored"
-version = "3.1.1"
-license = "MPL-2.0"
-
 [software]
 programmingLanguage = ["Rust"]
 applicationSubCategory = "Rust library"
-
-[accent]
-light = "#1d4ed8"
-dark = "#7aa2ff"
 
 [hero]
 headline = "A drop-in for {replaces.name}. Colours {stat1} faster, with the same bytes."
