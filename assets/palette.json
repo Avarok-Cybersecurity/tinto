@@ -1,0 +1,8 @@
+{
+  "name": "tinto",
+  "accent": { "light": "#1d4ed8", "dark": "#7aa2ff" },
+  "mark": {
+    "light": { "ink": "#6E59A5", "dye": "#1d4ed8" },
+    "dark": { "ink": "#9B87F5", "dye": "#7aa2ff" }
+  }
+}
