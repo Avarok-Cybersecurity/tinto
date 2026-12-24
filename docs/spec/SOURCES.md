@@ -30,7 +30,7 @@ publishes) was read.
 
 ## Black-box harness
 
-Scratch cargo project `spec-colored` (edition 2021) under the session scratchpad, depending on
+Scratch cargo project `spec-colored` (edition 2021) outside the repository, depending on
 `colored = "=3.1.1"` and `serde_json`. A second project, `spec-colored-nocolor`, depends on
 `colored` with `features = ["no-color"]`. Built with `CARGO_BUILD_JOBS=4`, rustc 1.100.1 on
 aarch64-apple-darwin (Apple M3 Max). Binaries, all written for this spec:
