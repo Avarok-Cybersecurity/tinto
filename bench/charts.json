@@ -1,0 +1,42 @@
+{
+  "name": "tinto",
+  "inputs": [
+    "bench/results/2026-12-24-apple-m3-max.jsonl"
+  ],
+  "doc": "docs/design/05-bench.md",
+  "singleThread": [
+    "format_built",
+    "build_format",
+    "log_line",
+    "long_4k",
+    "width_pad",
+    "truecolor"
+  ],
+  "headline": {
+    "workload": "build_format",
+    "threads": [
+      1,
+      4,
+      16
+    ]
+  },
+  "series": [
+    "tinto",
+    "colored",
+    "owo-colors"
+  ],
+  "contenders": [
+    {
+      "id": "tinto",
+      "label": "tinto 0.1.0"
+    },
+    {
+      "id": "colored",
+      "label": "colored 3.1.1"
+    },
+    {
+      "id": "owo-colors",
+      "label": "owo-colors 4.4.2"
+    }
+  ]
+}
