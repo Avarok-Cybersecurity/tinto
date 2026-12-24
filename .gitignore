@@ -4,3 +4,6 @@ Cargo.lock.bak
 .DS_Store
 site/node_modules
 site/dist
+
+# Private working record, kept out of the repository.
+/REFRESH*.md

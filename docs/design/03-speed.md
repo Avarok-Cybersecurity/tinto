@@ -4,7 +4,7 @@ Where colored spends its time, the mechanism tinto uses instead, and the predict
 
 ## Where the reference spends its time
 
-Black-box measurements of colored 3.1.1 (docs/spec/performance-claims.md and REFRESH.md,
+Black-box measurements of colored 3.1.1 (docs/spec/performance-claims.md,
 Apple M3 Max, one thread, release, fat LTO):
 
 | operation | colored 3.1.1 | lower bound |
