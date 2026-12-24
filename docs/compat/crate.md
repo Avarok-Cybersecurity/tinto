@@ -1,5 +1,7 @@
 # Crate, modules, control
 
+The crate root, its modules and re-exports, the `control` module and the `no-color` feature, each compared with colored 3.1.1.
+
 | item | status | how proved / note |
 |---|---|---|
 | crate root re-exports `Colorize`, `ColoredString`, `Color`, `Style`, `Styles`, `CustomColor` | same | golden (all cases use `use colored::*;` with tinto renamed), upstream suite |

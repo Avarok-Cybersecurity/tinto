@@ -1,0 +1,8 @@
+# Seeds for failure cases proptest has generated in the past. It is
+# automatically read and these particular cases re-run before any
+# novel cases are generated.
+#
+# It is recommended to check this file in to source control so that
+# everyone who runs the test benefits from these saved cases.
+cc 4c3dad28df2d40595483b410a18913fb808d78fbcaa1b7ededbb993377f0d9dc # shrinks to recipe = Recipe { text: "\u{1b}[0m", from_str: false, ops: [Method(0)] }, spec = 0, width = 0, precision = 0, colour = true, colorterm = 0
+cc 5267d837ff862d0f6c9199d60a9d51301d38b5b91c682e4150fb0aeab3f254e6 # shrinks to recipe = Recipe { text: "", from_str: false, ops: [Color(Basic(0))] }, spec = 3, width = 1, precision = 0, colour = true, colorterm = 0

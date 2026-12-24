@@ -1,5 +1,7 @@
 # 03 — Speed thesis
 
+Where colored spends its time, the mechanism tinto uses instead, and the predicted and measured result.
+
 ## Where the reference spends its time
 
 Black-box measurements of colored 3.1.1 (docs/spec/performance-claims.md and REFRESH.md,

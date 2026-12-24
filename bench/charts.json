@@ -3,7 +3,7 @@
   "inputs": [
     "bench/results/2026-12-24-apple-m3-max.jsonl"
   ],
-  "doc": "docs/design/05-bench.md",
+  "docs": ["README.md", "docs/design/05-bench.md"],
   "singleThread": [
     "format_built",
     "build_format",

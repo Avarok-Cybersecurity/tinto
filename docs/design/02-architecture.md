@@ -1,5 +1,7 @@
 # 02 Architecture
 
+tinto is a pure escape core (tables, code assembly, parsing and the colour decision) wrapped by the public types of the colored 3.1.1 interface, with the environment behind one trait. This chapter lists the modules and the boundary.
+
 ## Modules
 
 | module | role | pure? |

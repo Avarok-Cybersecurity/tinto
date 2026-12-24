@@ -1,5 +1,7 @@
 # 04 Proof
 
+How tinto shows it behaves exactly like colored 3.1.1: the test layers, what each covers, and the negative control that proves each check can fail.
+
 | Layer | What | Where | Count |
 |---|---|---|---|
 | Unit | the pure core: decimal writer for every `u8`, colour codes per layer, nearest colour (every palette entry, ties, brute force over a grid), prefix groups and separators, the style run for all 256 bit sets, the longest prefix, reset search (every ESC position in long text), re-arming, the colour decision for every rule with a fake environment (including that the terminal is asked only when needed), `COLORTERM` values, name and hex parsing with the panicking inputs | `src/*_tests.rs` | 24 |
