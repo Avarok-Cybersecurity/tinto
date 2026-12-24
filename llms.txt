@@ -1,0 +1,41 @@
+# tinto
+
+> tinto adds ANSI terminal colours and text styles to Rust strings ("error".red().bold()). It is
+> a drop-in replacement for the colored crate 3.1.1: the same Colorize trait, ColoredString,
+> Color, Style, Styles, CustomColor and control module, the same environment rules and the same
+> output bytes. colored's own integration test (27 tests) and its 6 examples pass unmodified
+> against it. It formats without allocation and is an independent implementation.
+
+Crate: tinto; crates.io https://crates.io/crates/tinto
+Version: 0.1.0
+License: MIT OR Apache-2.0
+Repository: https://github.com/Avarok-Cybersecurity/tinto
+Website: https://tinto.avarok.net
+Published by: Avarok Cybersecurity (https://github.com/Avarok-Cybersecurity)
+Rust: 1.80 or newer; Linux, macOS, Windows, wasm32-unknown-unknown
+
+## Migrating from colored
+
+Rename the dependency; no source change.
+
+    [dependencies]
+    colored = { package = "tinto", version = "0.1" }   # was colored = "3"
+
+Differences a caller can notice: none (docs/COMPAT.md lists every item as "same").
+
+## Speed (Apple M3 Max, one thread unless stated, median of 5 processes)
+
+- build and format "hello".red().bold().on_blue(): 39.4 ns vs colored 3.1.1 201 ns (5.11x);
+  4 threads 4.87x; 16 threads 6.66x
+- format an already-built value: 29.1 ns and 0 allocations vs 193 ns and 12 allocations (6.64x)
+- a log line with three coloured fields and a plain message: 157 ns vs 493 ns (3.13x)
+- owo-colors 4.4.2 (a different API with less work per value) is faster than tinto on most rows
+
+Raw data: bench/results/2026-12-24-apple-m3-max.jsonl
+
+## Docs
+
+- README: https://tinto.avarok.net/
+- Compatibility: https://tinto.avarok.net/docs/compat/
+- Design: https://tinto.avarok.net/docs/design/
+- API: https://docs.rs/tinto

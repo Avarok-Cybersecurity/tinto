@@ -1,0 +1,23 @@
+cff-version: 1.2.0
+message: "If you use this software, please cite it using these metadata."
+type: software
+title: "tinto"
+abstract: >-
+  Terminal colours and styles for Rust strings: an independent implementation of the colored
+  crate 3.1.1 interface (the Colorize trait, ColoredString, Color, Style, the control module)
+  with the same output bytes, formatting into the formatter without allocation. Rust 1.80.
+authors:
+  - family-names: "Braun"
+    given-names: "Thomas"
+version: "0.1.0"
+date-released: "2026-12-24"
+license: "MIT OR Apache-2.0"
+repository-code: "https://github.com/Avarok-Cybersecurity/tinto"
+url: "https://tinto.avarok.net"
+keywords:
+  - "terminal-colors"
+  - "ansi"
+  - "colored"
+  - "cli"
+  - "rust"
+  - "drop-in-replacement"

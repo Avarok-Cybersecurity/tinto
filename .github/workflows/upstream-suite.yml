@@ -1,0 +1,39 @@
+name: upstream suite
+
+# Runs colored 3.1.1's own integration test (tests/ansi_term_compat.rs, 27 tests) and its six
+# examples, unmodified, against tinto, in debug and release; each example's output must be
+# byte-identical to colored's. The files are downloaded at the v3.1.1 commit and never
+# committed. See compat/run-upstream-suite.sh and docs/spec/test-suite.md.
+
+on:
+  push:
+    branches: [main]
+  pull_request:
+  workflow_dispatch:
+
+permissions:
+  contents: read
+
+env:
+  CARGO_TERM_COLOR: always
+
+concurrency:
+  group: ${{ github.workflow }}-${{ github.ref }}
+  cancel-in-progress: true
+
+jobs:
+  suite:
+    name: colored 3.1.1 tests (${{ matrix.profile || 'debug' }})
+    runs-on: ubuntu-latest
+    timeout-minutes: 30
+    strategy:
+      fail-fast: false
+      matrix:
+        profile: ["", "--release"]
+    steps:
+      - uses: actions/checkout@3d3c42e5aac5ba805825da76410c181273ba90b1 # v7.0.1
+      - uses: dtolnay/rust-toolchain@39008827e6b4319a349e9a42dfc90579dd25f1ca # stable
+      - run: bash compat/run-upstream-suite.sh "$RUNNER_TEMP/upstream" ${{ matrix.profile }} | tee "$RUNNER_TEMP/suite.log"
+      - name: Summary
+        if: always()
+        run: grep -E '^(test result|FAILED|example )' "$RUNNER_TEMP/suite.log" | tee -a "$GITHUB_STEP_SUMMARY"
