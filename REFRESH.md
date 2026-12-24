@@ -1,8 +1,7 @@
 # REFRESH — crates:colored
 
 Project name **tinto** (crate `tinto`, repo Avarok-Cybersecurity/tinto, site tinto.avarok.net).
-Chosen through /auto-refresh-software on 2026-12-24 (shortlist-2026-12-24.md #1); run by a
-software-refresher agent.
+Started 2026-12-24: chosen for its reach and a measurable speed thesis.
 
 ## Target facts (phase 0, 2026-12-24)
 - crates.io `colored` 3.1.1 (released 2026-01-16), licence field `MPL-2.0`, LICENSE file MPL-2.0.
@@ -30,7 +29,7 @@ software-refresher agent.
 ## Licence verdict (phase 1)
 LICENSE file at 3.1.1: MPL-2.0 (weak / file copyleft); registry field agrees → **full clean
 room** (references/clean-room.md §1).
-- Implementer: this agent (software-refresher) and its implementation subagents. None opens the
+- Implementer: the lead agent and its implementation subagents. None opens the
   source of colored (GitHub, docs.rs [src] view, ~/.cargo/registry, vendored copies, test files).
   colored is used only as a black-box oracle (dev-dependency of the differential test and bench).
 - Spec agent: a separate Opus agent briefed with clean-room.md §2; writes docs/spec/ and
@@ -79,5 +78,5 @@ accent minimum light 5.82:1 (glass/orb1), dark 4.84:1 (glass/orb2).
 
 ## Roles
 - Spec agent: separate Opus agent (dirty side).
-- Implementer: software-refresher (lead) and one Opus implementation subagent (clean side); both worked from docs/spec/ only.
+- Implementer: the lead agent and one implementation subagent (clean side); both worked from docs/spec/ only.
 - Vetting: two read-only Opus agents (no source read).
