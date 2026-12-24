@@ -47,7 +47,7 @@ pub(crate) fn prefix(style: Style, bg: Option<Color>, fg: Option<Color>, truecol
     let mut sgr = Sgr::new();
     sgr.push(CSI);
     let (run, len) = &STYLE_RUNS[usize::from(style.bits())];
-    sgr.push_bytes(&run[..usize::from(*len)]);
+    sgr.push_padded(run, *len);
     let mut separate = *len > 0;
     for (color, layer) in [(bg, Layer::Bg), (fg, Layer::Fg)] {
         if let Some(color) = color {
@@ -66,7 +66,7 @@ pub(crate) fn prefix(style: Style, bg: Option<Color>, fg: Option<Color>, truecol
 pub(crate) fn reset_end(text: &str) -> Option<usize> {
     let bytes = text.as_bytes();
     let mut from = 0;
-    while let Some(i) = text[from..].find('\x1b') {
+    while let Some(i) = find_esc(&bytes[from..]) {
         let at = from + i;
         if bytes[at..].starts_with(RESET.as_bytes()) {
             return Some(at + RESET.len());
@@ -74,6 +74,27 @@ pub(crate) fn reset_end(text: &str) -> Option<usize> {
         from = at + 1;
     }
     None
+}
+
+/// The position of the first ESC byte. Whole 64-byte blocks are tested with a branch-free
+/// loop over a fixed-size array, which the compiler turns into vector compares; only a block
+/// that holds an ESC is searched bytewise.
+fn find_esc(bytes: &[u8]) -> Option<usize> {
+    const BLOCK: usize = 64;
+    let is_esc = |b: &u8| *b == 0x1b;
+    let mut blocks = bytes.chunks_exact(BLOCK);
+    let mut base = 0;
+    for block in &mut blocks {
+        let whole: Result<&[u8; BLOCK], _> = block.try_into();
+        let seen = whole.map_or(true, |whole| {
+            whole.iter().fold(0u8, |seen, b| seen | u8::from(is_esc(b))) != 0
+        });
+        if seen {
+            return block.iter().position(is_esc).map(|i| base + i);
+        }
+        base += BLOCK;
+    }
+    blocks.remainder().iter().position(is_esc).map(|i| base + i)
 }
 
 /// Calls `emit` with the pieces of `input` with `prefix` written again after every reset.

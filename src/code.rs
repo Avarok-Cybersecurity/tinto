@@ -7,6 +7,35 @@ use crate::Color;
 /// `ESC[1;2;4;7;3;5;8;9;48;2;255;255;255;38;2;255;255;255m`, 52 bytes.
 pub(crate) const SGR_CAPACITY: usize = 64;
 
+/// Room past the capacity, so that fixed-size chunks can be copied whole and the length
+/// advanced by their used part: a constant-size copy compiles to a few moves.
+const HEADROOM: usize = 16;
+
+/// A code no longer than four bytes, padded, with its length.
+type Padded = ([u8; 4], u8);
+
+const fn padded(code: &str) -> Padded {
+    let bytes = code.as_bytes();
+    let mut out = [0u8; 4];
+    let mut i = 0;
+    while i < bytes.len() {
+        out[i] = bytes[i];
+        i += 1;
+    }
+    (out, bytes.len() as u8)
+}
+
+/// [`BASIC`]'s codes as padded chunks, `[fg, bg]` per colour. Derived at compile time.
+const BASIC_PADDED: [[Padded; 2]; 16] = {
+    let mut out = [[([0u8; 4], 0u8); 2]; 16];
+    let mut i = 0;
+    while i < 16 {
+        out[i] = [padded(BASIC[i].fg), padded(BASIC[i].bg)];
+        i += 1;
+    }
+    out
+};
+
 /// Which layer a colour code selects.
 #[derive(Clone, Copy)]
 pub(crate) enum Layer {
@@ -22,6 +51,13 @@ impl Layer {
         }
     }
 
+    const fn index(self) -> usize {
+        match self {
+            Layer::Fg => 0,
+            Layer::Bg => 1,
+        }
+    }
+
     const fn extended(self) -> &'static str {
         match self {
             Layer::Fg => "38",
@@ -32,14 +68,14 @@ impl Layer {
 
 /// ASCII text built on the stack; never allocates.
 pub(crate) struct Sgr {
-    buf: [u8; SGR_CAPACITY],
+    buf: [u8; SGR_CAPACITY + HEADROOM],
     len: usize,
 }
 
 impl Sgr {
     pub(crate) const fn new() -> Self {
         Sgr {
-            buf: [0; SGR_CAPACITY],
+            buf: [0; SGR_CAPACITY + HEADROOM],
             len: 0,
         }
     }
@@ -55,19 +91,21 @@ impl Sgr {
         self.len = end;
     }
 
+    /// Copies all of `chunk` and keeps its first `len` bytes; `N` must not exceed the
+    /// headroom.
+    pub(crate) fn push_padded<const N: usize>(&mut self, chunk: &[u8; N], len: u8) {
+        self.buf[self.len..self.len + N].copy_from_slice(chunk);
+        self.len += usize::from(len);
+    }
+
     pub(crate) fn push_u8(&mut self, n: u8) {
-        let mut digits = [0u8; 3];
-        let start = match n {
-            0..=9 => 2,
-            10..=99 => 1,
-            _ => 0,
+        let digit = |d: u8| b'0' + d;
+        let (digits, len) = match n {
+            0..=9 => ([digit(n), 0, 0], 1),
+            10..=99 => ([digit(n / 10), digit(n % 10), 0], 2),
+            _ => ([digit(n / 100), digit(n / 10 % 10), digit(n % 10)], 3),
         };
-        digits[0] = b'0' + n / 100;
-        digits[1] = b'0' + n / 10 % 10;
-        digits[2] = b'0' + n % 10;
-        let end = self.len + 3 - start;
-        self.buf[self.len..end].copy_from_slice(&digits[start..]);
-        self.len = end;
+        self.push_padded(&digits, len);
     }
 
     /// The text so far. Only ASCII is ever pushed, so the conversion cannot fail.
@@ -93,12 +131,16 @@ impl Sgr {
                 self.push(";");
                 self.push_u8(b);
             }
-            Color::TrueColor { r, g, b } => self.push(layer.basic_code(&BASIC[nearest(r, g, b)])),
-            basic => {
-                let i = basic.basic_index().unwrap_or_default();
-                self.push(layer.basic_code(&BASIC[i]));
-            }
+            Color::TrueColor { r, g, b } => self.push_basic(nearest(r, g, b), layer),
+            basic => self.push_basic(basic.basic_index().unwrap_or_default(), layer),
         }
+    }
+}
+
+impl Sgr {
+    fn push_basic(&mut self, index: usize, layer: Layer) {
+        let (code, len) = &BASIC_PADDED[index][layer.index()];
+        self.push_padded(code, *len);
     }
 }
 

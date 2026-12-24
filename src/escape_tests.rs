@@ -89,3 +89,16 @@ fn every_reset_is_followed_by_the_prefix() {
     assert_eq!(rearm("\x1b[0m\x1b[0m"), "\x1b[0m<P>\x1b[0m<P>");
     assert_eq!(rearm("ab\x1b[0m"), "ab\x1b[0m<P>");
 }
+
+#[test]
+fn esc_is_found_in_every_position_of_long_text() {
+    for len in [0, 1, 31, 32, 33, 64, 100] {
+        let mut text = vec![b'x'; len];
+        assert_eq!(find_esc(&text), None);
+        for at in 0..len {
+            text[at] = 0x1b;
+            assert_eq!(find_esc(&text), Some(at), "len {len} at {at}");
+            text[at] = b'x';
+        }
+    }
+}
