@@ -1,0 +1,28 @@
+tinto is an independent implementation of terminal colours and text styles for Rust
+strings, written from a clean-room behavioural specification (docs/spec/) and from the
+published conventions it implements:
+
+  * ECMA-48, "Control Functions for Coded Character Sets", 5th edition (1991): the
+    Select Graphic Rendition (SGR) control sequence
+  * NO_COLOR (https://no-color.org/) and CLICOLOR / CLICOLOR_FORCE
+    (https://bixense.com/clicolors/)
+
+Its public API is compatible with the colored crate (3.1.1), which is licensed under
+MPL-2.0. No code, comments, tests or documentation text was taken from that crate or from
+any other copyleft project. The specification was written by a separate author from
+colored's public API documentation, README, changelog, manifest, CI configuration, issue
+tracker and black-box behaviour; the implementers worked from that specification only and
+never read the source of colored.
+
+The following permissively licensed projects were consulted as references: owo-colors
+(MIT), ansi_term (MIT) and heapdex (MIT), whose repository layout, CI, guards and benchmark
+harness tinto follows.
+
+colored 3.1.1 is used as a development-only dependency, as a black-box oracle in
+differential tests and as a benchmark baseline, and its own integration test and examples
+are downloaded at a pinned commit and run unmodified in CI (compat/run-upstream-suite.sh).
+None of these is part of any published build, and those files are never committed here.
+
+owo-colors (MIT) is a benchmark baseline only.
+
+The brand assets under assets/ are tinto's own.

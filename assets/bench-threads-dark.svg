@@ -1,0 +1,39 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 900 327" width="900" height="327" role="img" aria-label="build_format on N threads at once">
+<rect width="900" height="327" fill="#16131f"/>
+<g font-family="ui-sans-serif, -apple-system, 'Segoe UI', Helvetica, Arial, sans-serif">
+<text x="20" y="30" font-size="18" font-weight="600" fill="#f1eefb">build_format on N threads at once</text>
+<text x="20" y="52" font-size="13" fill="#b9b2cf">wall ns per operation per thread, median of 5 processes, log scale, lower is better</text>
+<line x1="150.0" y1="64" x2="150.0" y2="287" stroke="#2e2a3b"/>
+<text x="150.0" y="303" font-size="11" text-anchor="middle" fill="#b9b2cf">10.0 ns</text>
+<line x1="470.0" y1="64" x2="470.0" y2="287" stroke="#2e2a3b"/>
+<text x="470.0" y="303" font-size="11" text-anchor="middle" fill="#b9b2cf">100 ns</text>
+<line x1="790.0" y1="64" x2="790.0" y2="287" stroke="#2e2a3b"/>
+<text x="790.0" y="303" font-size="11" text-anchor="middle" fill="#b9b2cf">1.00 µs</text>
+<text x="140" y="99.5" font-size="13" text-anchor="end" fill="#f1eefb">1 thread</text>
+<rect x="150" y="70" width="190.4" height="14" rx="2" fill="#7aa2ff"/>
+<text x="346.4" y="81" font-size="11" fill="#b9b2cf">39.4 ns</text>
+<rect x="150" y="87" width="417.3" height="14" rx="2" fill="#9B87F5"/>
+<text x="573.3" y="98" font-size="11" fill="#b9b2cf">201 ns</text>
+<rect x="150" y="104" width="158.1" height="14" rx="2" fill="#5c5872"/>
+<text x="314.1" y="115" font-size="11" fill="#b9b2cf">31.2 ns</text>
+<text x="140" y="168.5" font-size="13" text-anchor="end" fill="#f1eefb">4 threads</text>
+<rect x="150" y="139" width="206.7" height="14" rx="2" fill="#7aa2ff"/>
+<text x="362.7" y="150" font-size="11" fill="#b9b2cf">44.2 ns</text>
+<rect x="150" y="156" width="426.8" height="14" rx="2" fill="#9B87F5"/>
+<text x="582.8" y="167" font-size="11" fill="#b9b2cf">216 ns</text>
+<rect x="150" y="173" width="163.1" height="14" rx="2" fill="#5c5872"/>
+<text x="319.1" y="184" font-size="11" fill="#b9b2cf">32.3 ns</text>
+<text x="140" y="237.5" font-size="13" text-anchor="end" fill="#f1eefb">16 threads</text>
+<rect x="150" y="208" width="216.7" height="14" rx="2" fill="#7aa2ff"/>
+<text x="372.7" y="219" font-size="11" fill="#b9b2cf">47.5 ns</text>
+<rect x="150" y="225" width="480.1" height="14" rx="2" fill="#9B87F5"/>
+<text x="636.1" y="236" font-size="11" fill="#b9b2cf">317 ns</text>
+<rect x="150" y="242" width="159.0" height="14" rx="2" fill="#5c5872"/>
+<text x="315.0" y="253" font-size="11" fill="#b9b2cf">31.4 ns</text>
+<rect x="150" y="313" width="10" height="10" rx="2" fill="#7aa2ff"/>
+<text x="164" y="322" font-size="11" fill="#f1eefb">tinto 0.1.0</text>
+<rect x="300" y="313" width="10" height="10" rx="2" fill="#9B87F5"/>
+<text x="314" y="322" font-size="11" fill="#f1eefb">colored 3.1.1</text>
+<rect x="450" y="313" width="10" height="10" rx="2" fill="#5c5872"/>
+<text x="464" y="322" font-size="11" fill="#f1eefb">owo-colors 4.4.2</text>
+</g></svg>

@@ -1,0 +1,7 @@
+blank_issues_enabled: false
+contact_links:
+  - name: Report a security vulnerability
+    url: https://github.com/Avarok-Cybersecurity/tinto/security/advisories/new
+    about: >-
+      Memory unsafety, a panic on untrusted input, or escape output that lets input inject control sequences beyond what it contains.
+      Please report these privately. See SECURITY.md.

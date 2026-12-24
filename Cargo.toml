@@ -1,0 +1,26 @@
+[package]
+name = "tinto"
+version = "0.1.0"
+edition = "2021"
+rust-version = "1.80"
+description = "Terminal colours and styles for Rust strings: a drop-in replacement for the colored crate 3.1.1 with the same API and output bytes, formatting without allocation."
+license = "MIT OR Apache-2.0"
+authors = ["Thomas Braun"]
+repository = "https://github.com/Avarok-Cybersecurity/tinto"
+homepage = "https://tinto.avarok.net/"
+documentation = "https://docs.rs/tinto"
+readme = "README.md"
+keywords = ["color", "ansi", "terminal", "colored", "style"]
+categories = ["command-line-interface", "text-processing", "value-formatting"]
+include = ["src/**/*.rs", "Cargo.toml", "README.md", "LICENSE-MIT", "LICENSE-APACHE", "NOTICE"]
+
+[features]
+# Never write an escape sequence; padding and every other behaviour stay the same.
+no-color = []
+
+[target.'cfg(windows)'.dependencies]
+windows-sys = { version = "0.61", features = ["Win32_Foundation", "Win32_System_Console"] }
+
+[dev-dependencies]
+colored = "=3.1.1"
+proptest = "1"

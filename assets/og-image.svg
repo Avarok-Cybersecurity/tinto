@@ -1,0 +1,17 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1200 630" width="1200" height="630" role="img" aria-label="tinto: a drop-in replacement for colored 3.1">
+  <title>tinto: a drop-in replacement for colored 3.1</title>
+  <rect width="1200" height="630" fill="#0c0a18"/>
+  <svg x="80" y="96" width="176" height="176" viewBox="0 0 64 64">
+  <path d="M18 8 H8 V56 H18" fill="none" stroke="#9B87F5" stroke-width="6" stroke-linecap="round" stroke-linejoin="round"/>
+  <rect x="24" y="12" width="34" height="9" rx="4.5" fill="#7aa2ff"/>
+  <rect x="24" y="28" width="24" height="9" rx="4.5" fill="#9B87F5"/>
+  <rect x="24" y="44" width="30" height="9" rx="4.5" fill="#7aa2ff"/>
+  </svg>
+  <g font-family="ui-sans-serif, -apple-system, 'Segoe UI', Helvetica, Arial, sans-serif">
+    <text x="296" y="215" font-size="108" font-weight="700" fill="#f1eefb">tinto</text>
+    <text x="80" y="362" font-size="44" font-weight="600" fill="#f1eefb">A drop-in replacement for colored 3.1</text>
+    <text x="80" y="420" font-size="30" fill="#b9b2cf">Terminal colours and styles for Rust: same API, same bytes</text>
+    <text x="80" y="470" font-size="30" fill="#b9b2cf">Escape codes written straight to the formatter, no allocation</text>
+    <text x="80" y="560" font-size="24" fill="#b9b2cf">MIT OR Apache-2.0 · github.com/Avarok-Cybersecurity/tinto</text>
+  </g>
+</svg>

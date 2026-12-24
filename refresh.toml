@@ -1,0 +1,84 @@
+# site/build.mjs reads this file (GeoHarness does not). Values the template cannot derive.
+contact = "contact@avarok.net"
+docsDirs = ["docs", "docs/design", "docs/compat"]
+docsDescription = "The {name} documentation: item-by-item compatibility with {replaces.name} {replaces.version}, design notes, the proof plan and the benchmark method."
+homeCards = ["How it works", "What this does not prove"]
+
+[replaces]
+name = "colored"
+version = "3.1.1"
+license = "MPL-2.0"
+
+[software]
+programmingLanguage = ["Rust"]
+applicationSubCategory = "Rust library"
+
+[accent]
+light = "#1d4ed8"
+dark = "#7aa2ff"
+
+[hero]
+headline = "A drop-in for {replaces.name}. Colours {stat1} faster, with the same bytes."
+lede = "Terminal colours and styles for Rust strings, with the same Colorize trait, types, environment rules and output as colored 3.1.1. colored's own test suite and examples pass unmodified. Formatting allocates nothing. MIT OR Apache-2.0."
+actions = [
+  { label = "Get started", href = "/#quick-start" },
+  { label = "See the benchmarks", href = "/#benchmarks" },
+]
+migration = [
+  " [dependencies]",
+  "- colored = \"3\"",
+  "+ colored = { package = \"tinto\", version = \"0.1\" }",
+]
+
+[[stats]]
+label = "faster build + format vs colored"
+sub = "{ours} vs {theirs} ns per value · \"hello\".red().bold().on_blue() · 1 thread"
+from = { file = "bench/results/2026-12-24-apple-m3-max.jsonl", key = "contender", where = { workload = "build_format", threads = 1 }, metric = "nsPerOp", ours = "tinto", theirs = "colored", better = "lower" }
+
+[[stats]]
+label = "faster formatting a built value"
+sub = "{ours} vs {theirs} ns · 0 allocations vs colored's 12"
+from = { file = "bench/results/2026-12-24-apple-m3-max.jsonl", key = "contender", where = { workload = "format_built", threads = 1 }, metric = "nsPerOp", ours = "tinto", theirs = "colored", better = "lower" }
+
+[[stats]]
+label = "on colored's own tests"
+sub = "colored 3.1.1's 27 integration tests and 6 examples pass unmodified against tinto"
+value = "0 fail"
+
+[bench]
+file = "bench/results/2026-12-24-apple-m3-max.jsonl"
+key = "contender"
+where = { workload = "build_format", threads = 1 }
+metric = "nsPerOp"
+title = "Build and format \"hello\".red().bold().on_blue(), 1 thread"
+caption = "Median of {runs} runs on an {cpu}. Raw data is committed; the chart is generated from it."
+unit = "nanoseconds per value, lower is better"
+rows = [
+  { match = "tinto", label = "tinto 0.1.0", ours = true },
+  { match = "owo-colors", label = "owo-colors 4.4.2 (different API)", ours = false },
+  { match = "colored", label = "colored 3.1.1", ours = false },
+]
+
+[[nav]]
+label = "Docs"
+href = "/docs/"
+
+[[nav]]
+label = "Benchmarks"
+href = "/#benchmarks"
+
+[[nav]]
+label = "Compatibility"
+href = "/docs/compat/"
+
+[[nav]]
+label = "API"
+href = "{apiDocs}"
+
+[[nav]]
+label = "GitHub"
+href = "{repo}"
+
+[[nav]]
+label = "crates.io"
+href = "{registry}"
