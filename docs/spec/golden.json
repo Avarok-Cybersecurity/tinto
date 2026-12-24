@@ -1,0 +1,4818 @@
+[
+  {
+    "colorized": true,
+    "colorterm": "truecolor",
+    "expr": "\"hi\".black()",
+    "fmt": "{}",
+    "out": "\u001b[30mhi\u001b[0m"
+  },
+  {
+    "colorized": false,
+    "colorterm": "truecolor",
+    "expr": "\"hi\".black()",
+    "fmt": "{}",
+    "out": "hi"
+  },
+  {
+    "colorized": true,
+    "colorterm": "truecolor",
+    "expr": "\"hi\".red()",
+    "fmt": "{}",
+    "out": "\u001b[31mhi\u001b[0m"
+  },
+  {
+    "colorized": false,
+    "colorterm": "truecolor",
+    "expr": "\"hi\".red()",
+    "fmt": "{}",
+    "out": "hi"
+  },
+  {
+    "colorized": true,
+    "colorterm": "truecolor",
+    "expr": "\"hi\".green()",
+    "fmt": "{}",
+    "out": "\u001b[32mhi\u001b[0m"
+  },
+  {
+    "colorized": false,
+    "colorterm": "truecolor",
+    "expr": "\"hi\".green()",
+    "fmt": "{}",
+    "out": "hi"
+  },
+  {
+    "colorized": true,
+    "colorterm": "truecolor",
+    "expr": "\"hi\".yellow()",
+    "fmt": "{}",
+    "out": "\u001b[33mhi\u001b[0m"
+  },
+  {
+    "colorized": false,
+    "colorterm": "truecolor",
+    "expr": "\"hi\".yellow()",
+    "fmt": "{}",
+    "out": "hi"
+  },
+  {
+    "colorized": true,
+    "colorterm": "truecolor",
+    "expr": "\"hi\".blue()",
+    "fmt": "{}",
+    "out": "\u001b[34mhi\u001b[0m"
+  },
+  {
+    "colorized": false,
+    "colorterm": "truecolor",
+    "expr": "\"hi\".blue()",
+    "fmt": "{}",
+    "out": "hi"
+  },
+  {
+    "colorized": true,
+    "colorterm": "truecolor",
+    "expr": "\"hi\".magenta()",
+    "fmt": "{}",
+    "out": "\u001b[35mhi\u001b[0m"
+  },
+  {
+    "colorized": false,
+    "colorterm": "truecolor",
+    "expr": "\"hi\".magenta()",
+    "fmt": "{}",
+    "out": "hi"
+  },
+  {
+    "colorized": true,
+    "colorterm": "truecolor",
+    "expr": "\"hi\".purple()",
+    "fmt": "{}",
+    "out": "\u001b[35mhi\u001b[0m"
+  },
+  {
+    "colorized": false,
+    "colorterm": "truecolor",
+    "expr": "\"hi\".purple()",
+    "fmt": "{}",
+    "out": "hi"
+  },
+  {
+    "colorized": true,
+    "colorterm": "truecolor",
+    "expr": "\"hi\".cyan()",
+    "fmt": "{}",
+    "out": "\u001b[36mhi\u001b[0m"
+  },
+  {
+    "colorized": false,
+    "colorterm": "truecolor",
+    "expr": "\"hi\".cyan()",
+    "fmt": "{}",
+    "out": "hi"
+  },
+  {
+    "colorized": true,
+    "colorterm": "truecolor",
+    "expr": "\"hi\".white()",
+    "fmt": "{}",
+    "out": "\u001b[37mhi\u001b[0m"
+  },
+  {
+    "colorized": false,
+    "colorterm": "truecolor",
+    "expr": "\"hi\".white()",
+    "fmt": "{}",
+    "out": "hi"
+  },
+  {
+    "colorized": true,
+    "colorterm": "truecolor",
+    "expr": "\"hi\".bright_black()",
+    "fmt": "{}",
+    "out": "\u001b[90mhi\u001b[0m"
+  },
+  {
+    "colorized": false,
+    "colorterm": "truecolor",
+    "expr": "\"hi\".bright_black()",
+    "fmt": "{}",
+    "out": "hi"
+  },
+  {
+    "colorized": true,
+    "colorterm": "truecolor",
+    "expr": "\"hi\".bright_red()",
+    "fmt": "{}",
+    "out": "\u001b[91mhi\u001b[0m"
+  },
+  {
+    "colorized": false,
+    "colorterm": "truecolor",
+    "expr": "\"hi\".bright_red()",
+    "fmt": "{}",
+    "out": "hi"
+  },
+  {
+    "colorized": true,
+    "colorterm": "truecolor",
+    "expr": "\"hi\".bright_green()",
+    "fmt": "{}",
+    "out": "\u001b[92mhi\u001b[0m"
+  },
+  {
+    "colorized": false,
+    "colorterm": "truecolor",
+    "expr": "\"hi\".bright_green()",
+    "fmt": "{}",
+    "out": "hi"
+  },
+  {
+    "colorized": true,
+    "colorterm": "truecolor",
+    "expr": "\"hi\".bright_yellow()",
+    "fmt": "{}",
+    "out": "\u001b[93mhi\u001b[0m"
+  },
+  {
+    "colorized": false,
+    "colorterm": "truecolor",
+    "expr": "\"hi\".bright_yellow()",
+    "fmt": "{}",
+    "out": "hi"
+  },
+  {
+    "colorized": true,
+    "colorterm": "truecolor",
+    "expr": "\"hi\".bright_blue()",
+    "fmt": "{}",
+    "out": "\u001b[94mhi\u001b[0m"
+  },
+  {
+    "colorized": false,
+    "colorterm": "truecolor",
+    "expr": "\"hi\".bright_blue()",
+    "fmt": "{}",
+    "out": "hi"
+  },
+  {
+    "colorized": true,
+    "colorterm": "truecolor",
+    "expr": "\"hi\".bright_magenta()",
+    "fmt": "{}",
+    "out": "\u001b[95mhi\u001b[0m"
+  },
+  {
+    "colorized": false,
+    "colorterm": "truecolor",
+    "expr": "\"hi\".bright_magenta()",
+    "fmt": "{}",
+    "out": "hi"
+  },
+  {
+    "colorized": true,
+    "colorterm": "truecolor",
+    "expr": "\"hi\".bright_purple()",
+    "fmt": "{}",
+    "out": "\u001b[95mhi\u001b[0m"
+  },
+  {
+    "colorized": false,
+    "colorterm": "truecolor",
+    "expr": "\"hi\".bright_purple()",
+    "fmt": "{}",
+    "out": "hi"
+  },
+  {
+    "colorized": true,
+    "colorterm": "truecolor",
+    "expr": "\"hi\".bright_cyan()",
+    "fmt": "{}",
+    "out": "\u001b[96mhi\u001b[0m"
+  },
+  {
+    "colorized": false,
+    "colorterm": "truecolor",
+    "expr": "\"hi\".bright_cyan()",
+    "fmt": "{}",
+    "out": "hi"
+  },
+  {
+    "colorized": true,
+    "colorterm": "truecolor",
+    "expr": "\"hi\".bright_white()",
+    "fmt": "{}",
+    "out": "\u001b[97mhi\u001b[0m"
+  },
+  {
+    "colorized": false,
+    "colorterm": "truecolor",
+    "expr": "\"hi\".bright_white()",
+    "fmt": "{}",
+    "out": "hi"
+  },
+  {
+    "colorized": true,
+    "colorterm": "truecolor",
+    "expr": "\"hi\".on_black()",
+    "fmt": "{}",
+    "out": "\u001b[40mhi\u001b[0m"
+  },
+  {
+    "colorized": false,
+    "colorterm": "truecolor",
+    "expr": "\"hi\".on_black()",
+    "fmt": "{}",
+    "out": "hi"
+  },
+  {
+    "colorized": true,
+    "colorterm": "truecolor",
+    "expr": "\"hi\".on_red()",
+    "fmt": "{}",
+    "out": "\u001b[41mhi\u001b[0m"
+  },
+  {
+    "colorized": false,
+    "colorterm": "truecolor",
+    "expr": "\"hi\".on_red()",
+    "fmt": "{}",
+    "out": "hi"
+  },
+  {
+    "colorized": true,
+    "colorterm": "truecolor",
+    "expr": "\"hi\".on_green()",
+    "fmt": "{}",
+    "out": "\u001b[42mhi\u001b[0m"
+  },
+  {
+    "colorized": false,
+    "colorterm": "truecolor",
+    "expr": "\"hi\".on_green()",
+    "fmt": "{}",
+    "out": "hi"
+  },
+  {
+    "colorized": true,
+    "colorterm": "truecolor",
+    "expr": "\"hi\".on_yellow()",
+    "fmt": "{}",
+    "out": "\u001b[43mhi\u001b[0m"
+  },
+  {
+    "colorized": false,
+    "colorterm": "truecolor",
+    "expr": "\"hi\".on_yellow()",
+    "fmt": "{}",
+    "out": "hi"
+  },
+  {
+    "colorized": true,
+    "colorterm": "truecolor",
+    "expr": "\"hi\".on_blue()",
+    "fmt": "{}",
+    "out": "\u001b[44mhi\u001b[0m"
+  },
+  {
+    "colorized": false,
+    "colorterm": "truecolor",
+    "expr": "\"hi\".on_blue()",
+    "fmt": "{}",
+    "out": "hi"
+  },
+  {
+    "colorized": true,
+    "colorterm": "truecolor",
+    "expr": "\"hi\".on_magenta()",
+    "fmt": "{}",
+    "out": "\u001b[45mhi\u001b[0m"
+  },
+  {
+    "colorized": false,
+    "colorterm": "truecolor",
+    "expr": "\"hi\".on_magenta()",
+    "fmt": "{}",
+    "out": "hi"
+  },
+  {
+    "colorized": true,
+    "colorterm": "truecolor",
+    "expr": "\"hi\".on_purple()",
+    "fmt": "{}",
+    "out": "\u001b[45mhi\u001b[0m"
+  },
+  {
+    "colorized": false,
+    "colorterm": "truecolor",
+    "expr": "\"hi\".on_purple()",
+    "fmt": "{}",
+    "out": "hi"
+  },
+  {
+    "colorized": true,
+    "colorterm": "truecolor",
+    "expr": "\"hi\".on_cyan()",
+    "fmt": "{}",
+    "out": "\u001b[46mhi\u001b[0m"
+  },
+  {
+    "colorized": false,
+    "colorterm": "truecolor",
+    "expr": "\"hi\".on_cyan()",
+    "fmt": "{}",
+    "out": "hi"
+  },
+  {
+    "colorized": true,
+    "colorterm": "truecolor",
+    "expr": "\"hi\".on_white()",
+    "fmt": "{}",
+    "out": "\u001b[47mhi\u001b[0m"
+  },
+  {
+    "colorized": false,
+    "colorterm": "truecolor",
+    "expr": "\"hi\".on_white()",
+    "fmt": "{}",
+    "out": "hi"
+  },
+  {
+    "colorized": true,
+    "colorterm": "truecolor",
+    "expr": "\"hi\".on_bright_black()",
+    "fmt": "{}",
+    "out": "\u001b[100mhi\u001b[0m"
+  },
+  {
+    "colorized": false,
+    "colorterm": "truecolor",
+    "expr": "\"hi\".on_bright_black()",
+    "fmt": "{}",
+    "out": "hi"
+  },
+  {
+    "colorized": true,
+    "colorterm": "truecolor",
+    "expr": "\"hi\".on_bright_red()",
+    "fmt": "{}",
+    "out": "\u001b[101mhi\u001b[0m"
+  },
+  {
+    "colorized": false,
+    "colorterm": "truecolor",
+    "expr": "\"hi\".on_bright_red()",
+    "fmt": "{}",
+    "out": "hi"
+  },
+  {
+    "colorized": true,
+    "colorterm": "truecolor",
+    "expr": "\"hi\".on_bright_green()",
+    "fmt": "{}",
+    "out": "\u001b[102mhi\u001b[0m"
+  },
+  {
+    "colorized": false,
+    "colorterm": "truecolor",
+    "expr": "\"hi\".on_bright_green()",
+    "fmt": "{}",
+    "out": "hi"
+  },
+  {
+    "colorized": true,
+    "colorterm": "truecolor",
+    "expr": "\"hi\".on_bright_yellow()",
+    "fmt": "{}",
+    "out": "\u001b[103mhi\u001b[0m"
+  },
+  {
+    "colorized": false,
+    "colorterm": "truecolor",
+    "expr": "\"hi\".on_bright_yellow()",
+    "fmt": "{}",
+    "out": "hi"
+  },
+  {
+    "colorized": true,
+    "colorterm": "truecolor",
+    "expr": "\"hi\".on_bright_blue()",
+    "fmt": "{}",
+    "out": "\u001b[104mhi\u001b[0m"
+  },
+  {
+    "colorized": false,
+    "colorterm": "truecolor",
+    "expr": "\"hi\".on_bright_blue()",
+    "fmt": "{}",
+    "out": "hi"
+  },
+  {
+    "colorized": true,
+    "colorterm": "truecolor",
+    "expr": "\"hi\".on_bright_magenta()",
+    "fmt": "{}",
+    "out": "\u001b[105mhi\u001b[0m"
+  },
+  {
+    "colorized": false,
+    "colorterm": "truecolor",
+    "expr": "\"hi\".on_bright_magenta()",
+    "fmt": "{}",
+    "out": "hi"
+  },
+  {
+    "colorized": true,
+    "colorterm": "truecolor",
+    "expr": "\"hi\".on_bright_purple()",
+    "fmt": "{}",
+    "out": "\u001b[105mhi\u001b[0m"
+  },
+  {
+    "colorized": false,
+    "colorterm": "truecolor",
+    "expr": "\"hi\".on_bright_purple()",
+    "fmt": "{}",
+    "out": "hi"
+  },
+  {
+    "colorized": true,
+    "colorterm": "truecolor",
+    "expr": "\"hi\".on_bright_cyan()",
+    "fmt": "{}",
+    "out": "\u001b[106mhi\u001b[0m"
+  },
+  {
+    "colorized": false,
+    "colorterm": "truecolor",
+    "expr": "\"hi\".on_bright_cyan()",
+    "fmt": "{}",
+    "out": "hi"
+  },
+  {
+    "colorized": true,
+    "colorterm": "truecolor",
+    "expr": "\"hi\".on_bright_white()",
+    "fmt": "{}",
+    "out": "\u001b[107mhi\u001b[0m"
+  },
+  {
+    "colorized": false,
+    "colorterm": "truecolor",
+    "expr": "\"hi\".on_bright_white()",
+    "fmt": "{}",
+    "out": "hi"
+  },
+  {
+    "colorized": true,
+    "colorterm": "truecolor",
+    "expr": "\"hi\".bold()",
+    "fmt": "{}",
+    "out": "\u001b[1mhi\u001b[0m"
+  },
+  {
+    "colorized": false,
+    "colorterm": "truecolor",
+    "expr": "\"hi\".bold()",
+    "fmt": "{}",
+    "out": "hi"
+  },
+  {
+    "colorized": true,
+    "colorterm": "truecolor",
+    "expr": "\"hi\".dimmed()",
+    "fmt": "{}",
+    "out": "\u001b[2mhi\u001b[0m"
+  },
+  {
+    "colorized": false,
+    "colorterm": "truecolor",
+    "expr": "\"hi\".dimmed()",
+    "fmt": "{}",
+    "out": "hi"
+  },
+  {
+    "colorized": true,
+    "colorterm": "truecolor",
+    "expr": "\"hi\".italic()",
+    "fmt": "{}",
+    "out": "\u001b[3mhi\u001b[0m"
+  },
+  {
+    "colorized": false,
+    "colorterm": "truecolor",
+    "expr": "\"hi\".italic()",
+    "fmt": "{}",
+    "out": "hi"
+  },
+  {
+    "colorized": true,
+    "colorterm": "truecolor",
+    "expr": "\"hi\".underline()",
+    "fmt": "{}",
+    "out": "\u001b[4mhi\u001b[0m"
+  },
+  {
+    "colorized": false,
+    "colorterm": "truecolor",
+    "expr": "\"hi\".underline()",
+    "fmt": "{}",
+    "out": "hi"
+  },
+  {
+    "colorized": true,
+    "colorterm": "truecolor",
+    "expr": "\"hi\".blink()",
+    "fmt": "{}",
+    "out": "\u001b[5mhi\u001b[0m"
+  },
+  {
+    "colorized": false,
+    "colorterm": "truecolor",
+    "expr": "\"hi\".blink()",
+    "fmt": "{}",
+    "out": "hi"
+  },
+  {
+    "colorized": true,
+    "colorterm": "truecolor",
+    "expr": "\"hi\".reverse()",
+    "fmt": "{}",
+    "out": "\u001b[7mhi\u001b[0m"
+  },
+  {
+    "colorized": false,
+    "colorterm": "truecolor",
+    "expr": "\"hi\".reverse()",
+    "fmt": "{}",
+    "out": "hi"
+  },
+  {
+    "colorized": true,
+    "colorterm": "truecolor",
+    "expr": "\"hi\".reversed()",
+    "fmt": "{}",
+    "out": "\u001b[7mhi\u001b[0m"
+  },
+  {
+    "colorized": false,
+    "colorterm": "truecolor",
+    "expr": "\"hi\".reversed()",
+    "fmt": "{}",
+    "out": "hi"
+  },
+  {
+    "colorized": true,
+    "colorterm": "truecolor",
+    "expr": "\"hi\".hidden()",
+    "fmt": "{}",
+    "out": "\u001b[8mhi\u001b[0m"
+  },
+  {
+    "colorized": false,
+    "colorterm": "truecolor",
+    "expr": "\"hi\".hidden()",
+    "fmt": "{}",
+    "out": "hi"
+  },
+  {
+    "colorized": true,
+    "colorterm": "truecolor",
+    "expr": "\"hi\".strikethrough()",
+    "fmt": "{}",
+    "out": "\u001b[9mhi\u001b[0m"
+  },
+  {
+    "colorized": false,
+    "colorterm": "truecolor",
+    "expr": "\"hi\".strikethrough()",
+    "fmt": "{}",
+    "out": "hi"
+  },
+  {
+    "colorized": true,
+    "colorterm": "truecolor",
+    "expr": "\"hi\".clear()",
+    "fmt": "{}",
+    "out": "hi"
+  },
+  {
+    "colorized": false,
+    "colorterm": "truecolor",
+    "expr": "\"hi\".clear()",
+    "fmt": "{}",
+    "out": "hi"
+  },
+  {
+    "colorized": true,
+    "colorterm": "truecolor",
+    "expr": "\"hi\".normal()",
+    "fmt": "{}",
+    "out": "hi"
+  },
+  {
+    "colorized": false,
+    "colorterm": "truecolor",
+    "expr": "\"hi\".normal()",
+    "fmt": "{}",
+    "out": "hi"
+  },
+  {
+    "colorized": true,
+    "colorterm": "truecolor",
+    "expr": "\"hi\".truecolor(0, 255, 136)",
+    "fmt": "{}",
+    "out": "\u001b[38;2;0;255;136mhi\u001b[0m"
+  },
+  {
+    "colorized": false,
+    "colorterm": "truecolor",
+    "expr": "\"hi\".truecolor(0, 255, 136)",
+    "fmt": "{}",
+    "out": "hi"
+  },
+  {
+    "colorized": true,
+    "colorterm": "truecolor",
+    "expr": "\"hi\".on_truecolor(135, 28, 167)",
+    "fmt": "{}",
+    "out": "\u001b[48;2;135;28;167mhi\u001b[0m"
+  },
+  {
+    "colorized": false,
+    "colorterm": "truecolor",
+    "expr": "\"hi\".on_truecolor(135, 28, 167)",
+    "fmt": "{}",
+    "out": "hi"
+  },
+  {
+    "colorized": true,
+    "colorterm": "truecolor",
+    "expr": "\"hi\".custom_color((1, 2, 3))",
+    "fmt": "{}",
+    "out": "\u001b[38;2;1;2;3mhi\u001b[0m"
+  },
+  {
+    "colorized": false,
+    "colorterm": "truecolor",
+    "expr": "\"hi\".custom_color((1, 2, 3))",
+    "fmt": "{}",
+    "out": "hi"
+  },
+  {
+    "colorized": true,
+    "colorterm": "truecolor",
+    "expr": "\"hi\".on_custom_color(CustomColor::new(4, 5, 6))",
+    "fmt": "{}",
+    "out": "\u001b[48;2;4;5;6mhi\u001b[0m"
+  },
+  {
+    "colorized": false,
+    "colorterm": "truecolor",
+    "expr": "\"hi\".on_custom_color(CustomColor::new(4, 5, 6))",
+    "fmt": "{}",
+    "out": "hi"
+  },
+  {
+    "colorized": true,
+    "colorterm": "truecolor",
+    "expr": "\"hi\".ansi_color(0)",
+    "fmt": "{}",
+    "out": "\u001b[38;5;0mhi\u001b[0m"
+  },
+  {
+    "colorized": false,
+    "colorterm": "truecolor",
+    "expr": "\"hi\".ansi_color(0)",
+    "fmt": "{}",
+    "out": "hi"
+  },
+  {
+    "colorized": true,
+    "colorterm": "truecolor",
+    "expr": "\"hi\".ansi_color(255)",
+    "fmt": "{}",
+    "out": "\u001b[38;5;255mhi\u001b[0m"
+  },
+  {
+    "colorized": false,
+    "colorterm": "truecolor",
+    "expr": "\"hi\".ansi_color(255)",
+    "fmt": "{}",
+    "out": "hi"
+  },
+  {
+    "colorized": true,
+    "colorterm": "truecolor",
+    "expr": "\"hi\".on_ansi_color(17)",
+    "fmt": "{}",
+    "out": "\u001b[48;5;17mhi\u001b[0m"
+  },
+  {
+    "colorized": false,
+    "colorterm": "truecolor",
+    "expr": "\"hi\".on_ansi_color(17)",
+    "fmt": "{}",
+    "out": "hi"
+  },
+  {
+    "colorized": true,
+    "colorterm": "truecolor",
+    "expr": "\"hi\".on_ansi_color(232u8)",
+    "fmt": "{}",
+    "out": "\u001b[48;5;232mhi\u001b[0m"
+  },
+  {
+    "colorized": false,
+    "colorterm": "truecolor",
+    "expr": "\"hi\".on_ansi_color(232u8)",
+    "fmt": "{}",
+    "out": "hi"
+  },
+  {
+    "colorized": true,
+    "colorterm": "truecolor",
+    "expr": "\"hi\".color(\"blue\")",
+    "fmt": "{}",
+    "out": "\u001b[34mhi\u001b[0m"
+  },
+  {
+    "colorized": false,
+    "colorterm": "truecolor",
+    "expr": "\"hi\".color(\"blue\")",
+    "fmt": "{}",
+    "out": "hi"
+  },
+  {
+    "colorized": true,
+    "colorterm": "truecolor",
+    "expr": "\"hi\".on_color(\"red\")",
+    "fmt": "{}",
+    "out": "\u001b[41mhi\u001b[0m"
+  },
+  {
+    "colorized": false,
+    "colorterm": "truecolor",
+    "expr": "\"hi\".on_color(\"red\")",
+    "fmt": "{}",
+    "out": "hi"
+  },
+  {
+    "colorized": true,
+    "colorterm": "truecolor",
+    "expr": "\"hi\".color(Color::BrightCyan)",
+    "fmt": "{}",
+    "out": "\u001b[96mhi\u001b[0m"
+  },
+  {
+    "colorized": false,
+    "colorterm": "truecolor",
+    "expr": "\"hi\".color(Color::BrightCyan)",
+    "fmt": "{}",
+    "out": "hi"
+  },
+  {
+    "colorized": true,
+    "colorterm": "truecolor",
+    "expr": "\"hi\".on_color(Color::TrueColor { r: 9, g: 8, b: 7 })",
+    "fmt": "{}",
+    "out": "\u001b[48;2;9;8;7mhi\u001b[0m"
+  },
+  {
+    "colorized": false,
+    "colorterm": "truecolor",
+    "expr": "\"hi\".on_color(Color::TrueColor { r: 9, g: 8, b: 7 })",
+    "fmt": "{}",
+    "out": "hi"
+  },
+  {
+    "colorized": true,
+    "colorterm": "truecolor",
+    "expr": "\"hi\".color(String::from(\"magenta\"))",
+    "fmt": "{}",
+    "out": "\u001b[35mhi\u001b[0m"
+  },
+  {
+    "colorized": false,
+    "colorterm": "truecolor",
+    "expr": "\"hi\".color(String::from(\"magenta\"))",
+    "fmt": "{}",
+    "out": "hi"
+  },
+  {
+    "colorized": true,
+    "colorterm": "truecolor",
+    "expr": "\"hi\".color(\"#0057B7\")",
+    "fmt": "{}",
+    "out": "\u001b[38;2;0;87;183mhi\u001b[0m"
+  },
+  {
+    "colorized": false,
+    "colorterm": "truecolor",
+    "expr": "\"hi\".color(\"#0057B7\")",
+    "fmt": "{}",
+    "out": "hi"
+  },
+  {
+    "colorized": true,
+    "colorterm": "truecolor",
+    "expr": "\"hi\".on_color(\"#fd0\")",
+    "fmt": "{}",
+    "out": "\u001b[48;2;255;221;0mhi\u001b[0m"
+  },
+  {
+    "colorized": false,
+    "colorterm": "truecolor",
+    "expr": "\"hi\".on_color(\"#fd0\")",
+    "fmt": "{}",
+    "out": "hi"
+  },
+  {
+    "colorized": true,
+    "colorterm": "truecolor",
+    "expr": "\"hi\".color(\"zorglub\")",
+    "fmt": "{}",
+    "out": "\u001b[37mhi\u001b[0m"
+  },
+  {
+    "colorized": false,
+    "colorterm": "truecolor",
+    "expr": "\"hi\".color(\"zorglub\")",
+    "fmt": "{}",
+    "out": "hi"
+  },
+  {
+    "colorized": true,
+    "colorterm": "truecolor",
+    "expr": "String::from(\"s\").green()",
+    "fmt": "{}",
+    "out": "\u001b[32ms\u001b[0m"
+  },
+  {
+    "colorized": false,
+    "colorterm": "truecolor",
+    "expr": "String::from(\"s\").green()",
+    "fmt": "{}",
+    "out": "s"
+  },
+  {
+    "colorized": true,
+    "colorterm": "truecolor",
+    "expr": "String::from(\"s\").green().bold()",
+    "fmt": "{}",
+    "out": "\u001b[1;32ms\u001b[0m"
+  },
+  {
+    "colorized": false,
+    "colorterm": "truecolor",
+    "expr": "String::from(\"s\").green().bold()",
+    "fmt": "{}",
+    "out": "s"
+  },
+  {
+    "colorized": true,
+    "colorterm": "truecolor",
+    "expr": "ColoredString::from(\"p\")",
+    "fmt": "{}",
+    "out": "p"
+  },
+  {
+    "colorized": false,
+    "colorterm": "truecolor",
+    "expr": "ColoredString::from(\"p\")",
+    "fmt": "{}",
+    "out": "p"
+  },
+  {
+    "colorized": true,
+    "colorterm": "truecolor",
+    "expr": "ColoredString::from(String::from(\"p\"))",
+    "fmt": "{}",
+    "out": "p"
+  },
+  {
+    "colorized": false,
+    "colorterm": "truecolor",
+    "expr": "ColoredString::from(String::from(\"p\"))",
+    "fmt": "{}",
+    "out": "p"
+  },
+  {
+    "colorized": true,
+    "colorterm": "truecolor",
+    "expr": "ColoredString::default()",
+    "fmt": "{}",
+    "out": ""
+  },
+  {
+    "colorized": false,
+    "colorterm": "truecolor",
+    "expr": "ColoredString::default()",
+    "fmt": "{}",
+    "out": ""
+  },
+  {
+    "colorized": true,
+    "colorterm": "truecolor",
+    "expr": "\"x\".red().bold().clear()",
+    "fmt": "{}",
+    "out": "x"
+  },
+  {
+    "colorized": false,
+    "colorterm": "truecolor",
+    "expr": "\"x\".red().bold().clear()",
+    "fmt": "{}",
+    "out": "x"
+  },
+  {
+    "colorized": true,
+    "colorterm": "truecolor",
+    "expr": "\"x\".red().on_blue().normal()",
+    "fmt": "{}",
+    "out": "x"
+  },
+  {
+    "colorized": false,
+    "colorterm": "truecolor",
+    "expr": "\"x\".red().on_blue().normal()",
+    "fmt": "{}",
+    "out": "x"
+  },
+  {
+    "colorized": true,
+    "colorterm": "truecolor",
+    "expr": "\"x\".red().blue()",
+    "fmt": "{}",
+    "out": "\u001b[34mx\u001b[0m"
+  },
+  {
+    "colorized": false,
+    "colorterm": "truecolor",
+    "expr": "\"x\".red().blue()",
+    "fmt": "{}",
+    "out": "x"
+  },
+  {
+    "colorized": true,
+    "colorterm": "truecolor",
+    "expr": "\"x\".on_red().on_blue()",
+    "fmt": "{}",
+    "out": "\u001b[44mx\u001b[0m"
+  },
+  {
+    "colorized": false,
+    "colorterm": "truecolor",
+    "expr": "\"x\".on_red().on_blue()",
+    "fmt": "{}",
+    "out": "x"
+  },
+  {
+    "colorized": true,
+    "colorterm": "truecolor",
+    "expr": "\"x\".bold().bold()",
+    "fmt": "{}",
+    "out": "\u001b[1mx\u001b[0m"
+  },
+  {
+    "colorized": false,
+    "colorterm": "truecolor",
+    "expr": "\"x\".bold().bold()",
+    "fmt": "{}",
+    "out": "x"
+  },
+  {
+    "colorized": true,
+    "colorterm": "truecolor",
+    "expr": "\"x\".bold().italic().bold()",
+    "fmt": "{}",
+    "out": "\u001b[1;3mx\u001b[0m"
+  },
+  {
+    "colorized": false,
+    "colorterm": "truecolor",
+    "expr": "\"x\".bold().italic().bold()",
+    "fmt": "{}",
+    "out": "x"
+  },
+  {
+    "colorized": true,
+    "colorterm": "truecolor",
+    "expr": "\"x\".yellow().blue().red()",
+    "fmt": "{}",
+    "out": "\u001b[31mx\u001b[0m"
+  },
+  {
+    "colorized": false,
+    "colorterm": "truecolor",
+    "expr": "\"x\".yellow().blue().red()",
+    "fmt": "{}",
+    "out": "x"
+  },
+  {
+    "colorized": true,
+    "colorterm": "truecolor",
+    "expr": "\"x\".purple().magenta()",
+    "fmt": "{}",
+    "out": "\u001b[35mx\u001b[0m"
+  },
+  {
+    "colorized": false,
+    "colorterm": "truecolor",
+    "expr": "\"x\".purple().magenta()",
+    "fmt": "{}",
+    "out": "x"
+  },
+  {
+    "colorized": true,
+    "colorterm": "truecolor",
+    "expr": "\"x\".bright_blue().on_bright_white()",
+    "fmt": "{}",
+    "out": "\u001b[107;94mx\u001b[0m"
+  },
+  {
+    "colorized": false,
+    "colorterm": "truecolor",
+    "expr": "\"x\".bright_blue().on_bright_white()",
+    "fmt": "{}",
+    "out": "x"
+  },
+  {
+    "colorized": true,
+    "colorterm": "truecolor",
+    "expr": "\"x\".normal().clear()",
+    "fmt": "{}",
+    "out": "x"
+  },
+  {
+    "colorized": false,
+    "colorterm": "truecolor",
+    "expr": "\"x\".normal().clear()",
+    "fmt": "{}",
+    "out": "x"
+  },
+  {
+    "colorized": true,
+    "colorterm": "truecolor",
+    "expr": "\"x\".clear().red()",
+    "fmt": "{}",
+    "out": "\u001b[31mx\u001b[0m"
+  },
+  {
+    "colorized": false,
+    "colorterm": "truecolor",
+    "expr": "\"x\".clear().red()",
+    "fmt": "{}",
+    "out": "x"
+  },
+  {
+    "colorized": true,
+    "colorterm": "truecolor",
+    "expr": "\"c\".red().on_blue()",
+    "fmt": "{}",
+    "out": "\u001b[44;31mc\u001b[0m"
+  },
+  {
+    "colorized": true,
+    "colorterm": "truecolor",
+    "expr": "\"c\".on_blue().red()",
+    "fmt": "{}",
+    "out": "\u001b[44;31mc\u001b[0m"
+  },
+  {
+    "colorized": true,
+    "colorterm": "truecolor",
+    "expr": "\"c\".bold().red().on_green()",
+    "fmt": "{}",
+    "out": "\u001b[1;42;31mc\u001b[0m"
+  },
+  {
+    "colorized": true,
+    "colorterm": "truecolor",
+    "expr": "\"c\".on_green().bold().red()",
+    "fmt": "{}",
+    "out": "\u001b[1;42;31mc\u001b[0m"
+  },
+  {
+    "colorized": true,
+    "colorterm": "truecolor",
+    "expr": "\"c\".italic().underline().bold()",
+    "fmt": "{}",
+    "out": "\u001b[1;4;3mc\u001b[0m"
+  },
+  {
+    "colorized": true,
+    "colorterm": "truecolor",
+    "expr": "\"c\".bold().underline().italic()",
+    "fmt": "{}",
+    "out": "\u001b[1;4;3mc\u001b[0m"
+  },
+  {
+    "colorized": true,
+    "colorterm": "truecolor",
+    "expr": "\"c\".strikethrough().hidden().blink().reversed().italic().underline().dimmed().bold()",
+    "fmt": "{}",
+    "out": "\u001b[1;2;4;7;3;5;8;9mc\u001b[0m"
+  },
+  {
+    "colorized": true,
+    "colorterm": "truecolor",
+    "expr": "\"c\".bold().dimmed().underline().reversed().italic().blink().hidden().strikethrough()",
+    "fmt": "{}",
+    "out": "\u001b[1;2;4;7;3;5;8;9mc\u001b[0m"
+  },
+  {
+    "colorized": true,
+    "colorterm": "truecolor",
+    "expr": "\"c\".dimmed().italic()",
+    "fmt": "{}",
+    "out": "\u001b[2;3mc\u001b[0m"
+  },
+  {
+    "colorized": true,
+    "colorterm": "truecolor",
+    "expr": "\"c\".blink().hidden()",
+    "fmt": "{}",
+    "out": "\u001b[5;8mc\u001b[0m"
+  },
+  {
+    "colorized": true,
+    "colorterm": "truecolor",
+    "expr": "\"c\".reversed().underline()",
+    "fmt": "{}",
+    "out": "\u001b[4;7mc\u001b[0m"
+  },
+  {
+    "colorized": true,
+    "colorterm": "truecolor",
+    "expr": "\"c\".strikethrough().bold().on_bright_red().bright_green()",
+    "fmt": "{}",
+    "out": "\u001b[1;9;101;92mc\u001b[0m"
+  },
+  {
+    "colorized": true,
+    "colorterm": "truecolor",
+    "expr": "\"c\".truecolor(1, 2, 3).on_truecolor(4, 5, 6)",
+    "fmt": "{}",
+    "out": "\u001b[48;2;4;5;6;38;2;1;2;3mc\u001b[0m"
+  },
+  {
+    "colorized": true,
+    "colorterm": "truecolor",
+    "expr": "\"c\".on_truecolor(4, 5, 6).truecolor(1, 2, 3).bold()",
+    "fmt": "{}",
+    "out": "\u001b[1;48;2;4;5;6;38;2;1;2;3mc\u001b[0m"
+  },
+  {
+    "colorized": true,
+    "colorterm": "truecolor",
+    "expr": "\"c\".ansi_color(100).on_ansi_color(200).underline()",
+    "fmt": "{}",
+    "out": "\u001b[4;48;5;200;38;5;100mc\u001b[0m"
+  },
+  {
+    "colorized": true,
+    "colorterm": "truecolor",
+    "expr": "\"c\".red().on_ansi_color(3)",
+    "fmt": "{}",
+    "out": "\u001b[48;5;3;31mc\u001b[0m"
+  },
+  {
+    "colorized": true,
+    "colorterm": "truecolor",
+    "expr": "\"c\".ansi_color(9).on_red()",
+    "fmt": "{}",
+    "out": "\u001b[41;38;5;9mc\u001b[0m"
+  },
+  {
+    "colorized": true,
+    "colorterm": "truecolor",
+    "expr": "\"c\".custom_color((10, 20, 30)).on_custom_color((40, 50, 60)).italic()",
+    "fmt": "{}",
+    "out": "\u001b[3;48;2;40;50;60;38;2;10;20;30mc\u001b[0m"
+  },
+  {
+    "colorized": true,
+    "colorterm": "truecolor",
+    "expr": "\"c\".color(\"bright red\").on_color(\"bright black\")",
+    "fmt": "{}",
+    "out": "\u001b[100;91mc\u001b[0m"
+  },
+  {
+    "colorized": true,
+    "colorterm": "truecolor",
+    "expr": "\"c\".bold().italic().underline().on_white().black()",
+    "fmt": "{}",
+    "out": "\u001b[1;4;3;47;30mc\u001b[0m"
+  },
+  {
+    "colorized": true,
+    "colorterm": "truecolor",
+    "expr": "\"c\".hidden().red()",
+    "fmt": "{}",
+    "out": "\u001b[8;31mc\u001b[0m"
+  },
+  {
+    "colorized": true,
+    "colorterm": "truecolor",
+    "expr": "\"c\".dimmed().on_cyan().bright_yellow()",
+    "fmt": "{}",
+    "out": "\u001b[2;46;93mc\u001b[0m"
+  },
+  {
+    "colorized": true,
+    "colorterm": "truecolor",
+    "expr": "\"\".red()",
+    "fmt": "{}",
+    "out": "\u001b[31m\u001b[0m"
+  },
+  {
+    "colorized": false,
+    "colorterm": "truecolor",
+    "expr": "\"\".red()",
+    "fmt": "{}",
+    "out": ""
+  },
+  {
+    "colorized": true,
+    "colorterm": "truecolor",
+    "expr": "\"\".bold()",
+    "fmt": "{}",
+    "out": "\u001b[1m\u001b[0m"
+  },
+  {
+    "colorized": false,
+    "colorterm": "truecolor",
+    "expr": "\"\".bold()",
+    "fmt": "{}",
+    "out": ""
+  },
+  {
+    "colorized": true,
+    "colorterm": "truecolor",
+    "expr": "\"\".on_red()",
+    "fmt": "{}",
+    "out": "\u001b[41m\u001b[0m"
+  },
+  {
+    "colorized": false,
+    "colorterm": "truecolor",
+    "expr": "\"\".on_red()",
+    "fmt": "{}",
+    "out": ""
+  },
+  {
+    "colorized": true,
+    "colorterm": "truecolor",
+    "expr": "\"\".normal()",
+    "fmt": "{}",
+    "out": ""
+  },
+  {
+    "colorized": false,
+    "colorterm": "truecolor",
+    "expr": "\"\".normal()",
+    "fmt": "{}",
+    "out": ""
+  },
+  {
+    "colorized": true,
+    "colorterm": "truecolor",
+    "expr": "\"\".red().on_blue().bold()",
+    "fmt": "{}",
+    "out": "\u001b[1;44;31m\u001b[0m"
+  },
+  {
+    "colorized": false,
+    "colorterm": "truecolor",
+    "expr": "\"\".red().on_blue().bold()",
+    "fmt": "{}",
+    "out": ""
+  },
+  {
+    "colorized": true,
+    "colorterm": "truecolor",
+    "expr": "\" \".red()",
+    "fmt": "{}",
+    "out": "\u001b[31m \u001b[0m"
+  },
+  {
+    "colorized": false,
+    "colorterm": "truecolor",
+    "expr": "\" \".red()",
+    "fmt": "{}",
+    "out": " "
+  },
+  {
+    "colorized": true,
+    "colorterm": "truecolor",
+    "expr": "\"a\\nb\".red()",
+    "fmt": "{}",
+    "out": "\u001b[31ma\nb\u001b[0m"
+  },
+  {
+    "colorized": false,
+    "colorterm": "truecolor",
+    "expr": "\"a\\nb\".red()",
+    "fmt": "{}",
+    "out": "a\nb"
+  },
+  {
+    "colorized": true,
+    "colorterm": "truecolor",
+    "expr": "\"a\\tb\".on_blue()",
+    "fmt": "{}",
+    "out": "\u001b[44ma\tb\u001b[0m"
+  },
+  {
+    "colorized": false,
+    "colorterm": "truecolor",
+    "expr": "\"a\\tb\".on_blue()",
+    "fmt": "{}",
+    "out": "a\tb"
+  },
+  {
+    "colorized": true,
+    "colorterm": "truecolor",
+    "expr": "\"\\n\".bold()",
+    "fmt": "{}",
+    "out": "\u001b[1m\n\u001b[0m"
+  },
+  {
+    "colorized": false,
+    "colorterm": "truecolor",
+    "expr": "\"\\n\".bold()",
+    "fmt": "{}",
+    "out": "\n"
+  },
+  {
+    "colorized": true,
+    "colorterm": "truecolor",
+    "expr": "\"héllo\".cyan()",
+    "fmt": "{}",
+    "out": "\u001b[36mhéllo\u001b[0m"
+  },
+  {
+    "colorized": false,
+    "colorterm": "truecolor",
+    "expr": "\"héllo\".cyan()",
+    "fmt": "{}",
+    "out": "héllo"
+  },
+  {
+    "colorized": true,
+    "colorterm": "truecolor",
+    "expr": "\"日本語\".magenta().on_white()",
+    "fmt": "{}",
+    "out": "\u001b[47;35m日本語\u001b[0m"
+  },
+  {
+    "colorized": false,
+    "colorterm": "truecolor",
+    "expr": "\"日本語\".magenta().on_white()",
+    "fmt": "{}",
+    "out": "日本語"
+  },
+  {
+    "colorized": true,
+    "colorterm": "truecolor",
+    "expr": "\"🦀\".bright_red()",
+    "fmt": "{}",
+    "out": "\u001b[91m🦀\u001b[0m"
+  },
+  {
+    "colorized": false,
+    "colorterm": "truecolor",
+    "expr": "\"🦀\".bright_red()",
+    "fmt": "{}",
+    "out": "🦀"
+  },
+  {
+    "colorized": true,
+    "colorterm": "truecolor",
+    "expr": "\"a\\r\\nb\".green()",
+    "fmt": "{}",
+    "out": "\u001b[32ma\r\nb\u001b[0m"
+  },
+  {
+    "colorized": false,
+    "colorterm": "truecolor",
+    "expr": "\"a\\r\\nb\".green()",
+    "fmt": "{}",
+    "out": "a\r\nb"
+  },
+  {
+    "colorized": true,
+    "colorterm": "truecolor",
+    "expr": "\"a\\x1b[0mb\".red()",
+    "fmt": "{}",
+    "out": "\u001b[31ma\u001b[0m\u001b[31mb\u001b[0m"
+  },
+  {
+    "colorized": false,
+    "colorterm": "truecolor",
+    "expr": "\"a\\x1b[0mb\".red()",
+    "fmt": "{}",
+    "out": "a\u001b[0mb"
+  },
+  {
+    "colorized": true,
+    "colorterm": "truecolor",
+    "expr": "\"a\\x1b[0mb\\x1b[0mc\".bold().on_blue().green()",
+    "fmt": "{}",
+    "out": "\u001b[1;44;32ma\u001b[0m\u001b[1;44;32mb\u001b[0m\u001b[1;44;32mc\u001b[0m"
+  },
+  {
+    "colorized": false,
+    "colorterm": "truecolor",
+    "expr": "\"a\\x1b[0mb\\x1b[0mc\".bold().on_blue().green()",
+    "fmt": "{}",
+    "out": "a\u001b[0mb\u001b[0mc"
+  },
+  {
+    "colorized": true,
+    "colorterm": "truecolor",
+    "expr": "\"ab\\x1b[0m\".red()",
+    "fmt": "{}",
+    "out": "\u001b[31mab\u001b[0m\u001b[31m\u001b[0m"
+  },
+  {
+    "colorized": false,
+    "colorterm": "truecolor",
+    "expr": "\"ab\\x1b[0m\".red()",
+    "fmt": "{}",
+    "out": "ab\u001b[0m"
+  },
+  {
+    "colorized": true,
+    "colorterm": "truecolor",
+    "expr": "\"\\x1b[0m\".red()",
+    "fmt": "{}",
+    "out": "\u001b[31m\u001b[0m\u001b[31m\u001b[0m"
+  },
+  {
+    "colorized": false,
+    "colorterm": "truecolor",
+    "expr": "\"\\x1b[0m\".red()",
+    "fmt": "{}",
+    "out": "\u001b[0m"
+  },
+  {
+    "colorized": true,
+    "colorterm": "truecolor",
+    "expr": "\"\\x1b[0m\\x1b[0m\".bold()",
+    "fmt": "{}",
+    "out": "\u001b[1m\u001b[0m\u001b[1m\u001b[0m\u001b[1m\u001b[0m"
+  },
+  {
+    "colorized": false,
+    "colorterm": "truecolor",
+    "expr": "\"\\x1b[0m\\x1b[0m\".bold()",
+    "fmt": "{}",
+    "out": "\u001b[0m\u001b[0m"
+  },
+  {
+    "colorized": true,
+    "colorterm": "truecolor",
+    "expr": "\"a\\x1b[mb\".red()",
+    "fmt": "{}",
+    "out": "\u001b[31ma\u001b[mb\u001b[0m"
+  },
+  {
+    "colorized": false,
+    "colorterm": "truecolor",
+    "expr": "\"a\\x1b[mb\".red()",
+    "fmt": "{}",
+    "out": "a\u001b[mb"
+  },
+  {
+    "colorized": true,
+    "colorterm": "truecolor",
+    "expr": "\"a\\x1b[0mb\".on_red()",
+    "fmt": "{}",
+    "out": "\u001b[41ma\u001b[0m\u001b[41mb\u001b[0m"
+  },
+  {
+    "colorized": false,
+    "colorterm": "truecolor",
+    "expr": "\"a\\x1b[0mb\".on_red()",
+    "fmt": "{}",
+    "out": "a\u001b[0mb"
+  },
+  {
+    "colorized": true,
+    "colorterm": "truecolor",
+    "expr": "\"a\\x1b[0mb\".bold()",
+    "fmt": "{}",
+    "out": "\u001b[1ma\u001b[0m\u001b[1mb\u001b[0m"
+  },
+  {
+    "colorized": false,
+    "colorterm": "truecolor",
+    "expr": "\"a\\x1b[0mb\".bold()",
+    "fmt": "{}",
+    "out": "a\u001b[0mb"
+  },
+  {
+    "colorized": true,
+    "colorterm": "truecolor",
+    "expr": "\"a\\x1b[0mb\".clear()",
+    "fmt": "{}",
+    "out": "a\u001b[0mb"
+  },
+  {
+    "colorized": false,
+    "colorterm": "truecolor",
+    "expr": "\"a\\x1b[0mb\".clear()",
+    "fmt": "{}",
+    "out": "a\u001b[0mb"
+  },
+  {
+    "colorized": true,
+    "colorterm": "truecolor",
+    "expr": "\"a\\x1b[31mb\".blue()",
+    "fmt": "{}",
+    "out": "\u001b[34ma\u001b[31mb\u001b[0m"
+  },
+  {
+    "colorized": false,
+    "colorterm": "truecolor",
+    "expr": "\"a\\x1b[31mb\".blue()",
+    "fmt": "{}",
+    "out": "a\u001b[31mb"
+  },
+  {
+    "colorized": true,
+    "colorterm": "truecolor",
+    "expr": "\"x\\x1b[0my\".blue()",
+    "fmt": "{}",
+    "out": "\u001b[34mx\u001b[0m\u001b[34my\u001b[0m"
+  },
+  {
+    "colorized": false,
+    "colorterm": "truecolor",
+    "expr": "\"x\\x1b[0my\".blue()",
+    "fmt": "{}",
+    "out": "x\u001b[0my"
+  },
+  {
+    "colorized": true,
+    "colorterm": "truecolor",
+    "expr": "format!(\"x{}y\", \"in\".red()).blue()",
+    "fmt": "{}",
+    "out": "\u001b[34mx\u001b[31min\u001b[0m\u001b[34my\u001b[0m"
+  },
+  {
+    "colorized": false,
+    "colorterm": "truecolor",
+    "expr": "format!(\"x{}y\", \"in\".red()).blue()",
+    "fmt": "{}",
+    "out": "xiny"
+  },
+  {
+    "colorized": true,
+    "colorterm": "truecolor",
+    "expr": "format!(\"x{}y\", \"in\".red()).bold()",
+    "fmt": "{}",
+    "out": "\u001b[1mx\u001b[31min\u001b[0m\u001b[1my\u001b[0m"
+  },
+  {
+    "colorized": false,
+    "colorterm": "truecolor",
+    "expr": "format!(\"x{}y\", \"in\".red()).bold()",
+    "fmt": "{}",
+    "out": "xiny"
+  },
+  {
+    "colorized": true,
+    "colorterm": "truecolor",
+    "expr": "format!(\"[{}]\", \"in\".on_red()).on_blue().white()",
+    "fmt": "{}",
+    "out": "\u001b[44;37m[\u001b[41min\u001b[0m\u001b[44;37m]\u001b[0m"
+  },
+  {
+    "colorized": false,
+    "colorterm": "truecolor",
+    "expr": "format!(\"[{}]\", \"in\".on_red()).on_blue().white()",
+    "fmt": "{}",
+    "out": "[in]"
+  },
+  {
+    "colorized": true,
+    "colorterm": "truecolor",
+    "expr": "format!(\"{}{}\", \"a\".red(), \"b\".green()).underline()",
+    "fmt": "{}",
+    "out": "\u001b[4m\u001b[31ma\u001b[0m\u001b[4m\u001b[32mb\u001b[0m\u001b[4m\u001b[0m"
+  },
+  {
+    "colorized": false,
+    "colorterm": "truecolor",
+    "expr": "format!(\"{}{}\", \"a\".red(), \"b\".green()).underline()",
+    "fmt": "{}",
+    "out": "ab"
+  },
+  {
+    "colorized": true,
+    "colorterm": "truecolor",
+    "expr": "\"hello\".red()",
+    "fmt": "{:>10}",
+    "out": "\u001b[31m     hello\u001b[0m"
+  },
+  {
+    "colorized": false,
+    "colorterm": "truecolor",
+    "expr": "\"hello\".red()",
+    "fmt": "{:>10}",
+    "out": "     hello"
+  },
+  {
+    "colorized": true,
+    "colorterm": "truecolor",
+    "expr": "\"hello\".red()",
+    "fmt": "{:<10}",
+    "out": "\u001b[31mhello     \u001b[0m"
+  },
+  {
+    "colorized": false,
+    "colorterm": "truecolor",
+    "expr": "\"hello\".red()",
+    "fmt": "{:<10}",
+    "out": "hello     "
+  },
+  {
+    "colorized": true,
+    "colorterm": "truecolor",
+    "expr": "\"hello\".red()",
+    "fmt": "{:^9}",
+    "out": "\u001b[31m  hello  \u001b[0m"
+  },
+  {
+    "colorized": false,
+    "colorterm": "truecolor",
+    "expr": "\"hello\".red()",
+    "fmt": "{:^9}",
+    "out": "  hello  "
+  },
+  {
+    "colorized": true,
+    "colorterm": "truecolor",
+    "expr": "\"hello\".red()",
+    "fmt": "{:^10}",
+    "out": "\u001b[31m  hello   \u001b[0m"
+  },
+  {
+    "colorized": false,
+    "colorterm": "truecolor",
+    "expr": "\"hello\".red()",
+    "fmt": "{:^10}",
+    "out": "  hello   "
+  },
+  {
+    "colorized": true,
+    "colorterm": "truecolor",
+    "expr": "\"hello\".red()",
+    "fmt": "{:.3}",
+    "out": "\u001b[31mhel\u001b[0m"
+  },
+  {
+    "colorized": false,
+    "colorterm": "truecolor",
+    "expr": "\"hello\".red()",
+    "fmt": "{:.3}",
+    "out": "hel"
+  },
+  {
+    "colorized": true,
+    "colorterm": "truecolor",
+    "expr": "\"hello\".red()",
+    "fmt": "{:-<12.2}",
+    "out": "\u001b[31mhe----------\u001b[0m"
+  },
+  {
+    "colorized": false,
+    "colorterm": "truecolor",
+    "expr": "\"hello\".red()",
+    "fmt": "{:-<12.2}",
+    "out": "he----------"
+  },
+  {
+    "colorized": true,
+    "colorterm": "truecolor",
+    "expr": "\"hello\".red()",
+    "fmt": "{:*^11.4}",
+    "out": "\u001b[31m***hell****\u001b[0m"
+  },
+  {
+    "colorized": false,
+    "colorterm": "truecolor",
+    "expr": "\"hello\".red()",
+    "fmt": "{:*^11.4}",
+    "out": "***hell****"
+  },
+  {
+    "colorized": true,
+    "colorterm": "truecolor",
+    "expr": "\"hello\".red()",
+    "fmt": "{:10}",
+    "out": "\u001b[31mhello     \u001b[0m"
+  },
+  {
+    "colorized": false,
+    "colorterm": "truecolor",
+    "expr": "\"hello\".red()",
+    "fmt": "{:10}",
+    "out": "hello     "
+  },
+  {
+    "colorized": true,
+    "colorterm": "truecolor",
+    "expr": "\"hello\".red()",
+    "fmt": "{:.0}",
+    "out": "\u001b[31m\u001b[0m"
+  },
+  {
+    "colorized": false,
+    "colorterm": "truecolor",
+    "expr": "\"hello\".red()",
+    "fmt": "{:.0}",
+    "out": ""
+  },
+  {
+    "colorized": true,
+    "colorterm": "truecolor",
+    "expr": "\"hello\".red()",
+    "fmt": "{:>3}",
+    "out": "\u001b[31mhello\u001b[0m"
+  },
+  {
+    "colorized": false,
+    "colorterm": "truecolor",
+    "expr": "\"hello\".red()",
+    "fmt": "{:>3}",
+    "out": "hello"
+  },
+  {
+    "colorized": true,
+    "colorterm": "truecolor",
+    "expr": "\"hello\".red()",
+    "fmt": "{:>5.1}",
+    "out": "\u001b[31m    h\u001b[0m"
+  },
+  {
+    "colorized": false,
+    "colorterm": "truecolor",
+    "expr": "\"hello\".red()",
+    "fmt": "{:>5.1}",
+    "out": "    h"
+  },
+  {
+    "colorized": true,
+    "colorterm": "truecolor",
+    "expr": "\"hello\".red()",
+    "fmt": "{:_>8}",
+    "out": "\u001b[31m___hello\u001b[0m"
+  },
+  {
+    "colorized": false,
+    "colorterm": "truecolor",
+    "expr": "\"hello\".red()",
+    "fmt": "{:_>8}",
+    "out": "___hello"
+  },
+  {
+    "colorized": true,
+    "colorterm": "truecolor",
+    "expr": "\"hello\".red()",
+    "fmt": "{:05}",
+    "out": "\u001b[31mhello\u001b[0m"
+  },
+  {
+    "colorized": false,
+    "colorterm": "truecolor",
+    "expr": "\"hello\".red()",
+    "fmt": "{:05}",
+    "out": "hello"
+  },
+  {
+    "colorized": true,
+    "colorterm": "truecolor",
+    "expr": "\"hello\".red()",
+    "fmt": "{:+}",
+    "out": "\u001b[31mhello\u001b[0m"
+  },
+  {
+    "colorized": false,
+    "colorterm": "truecolor",
+    "expr": "\"hello\".red()",
+    "fmt": "{:+}",
+    "out": "hello"
+  },
+  {
+    "colorized": true,
+    "colorterm": "truecolor",
+    "expr": "\"hello\".red()",
+    "fmt": "{:#}",
+    "out": "\u001b[31mhello\u001b[0m"
+  },
+  {
+    "colorized": false,
+    "colorterm": "truecolor",
+    "expr": "\"hello\".red()",
+    "fmt": "{:#}",
+    "out": "hello"
+  },
+  {
+    "colorized": true,
+    "colorterm": "truecolor",
+    "expr": "\"hello\".red()",
+    "fmt": "{:.10}",
+    "out": "\u001b[31mhello\u001b[0m"
+  },
+  {
+    "colorized": false,
+    "colorterm": "truecolor",
+    "expr": "\"hello\".red()",
+    "fmt": "{:.10}",
+    "out": "hello"
+  },
+  {
+    "colorized": true,
+    "colorterm": "truecolor",
+    "expr": "\"hello\".red()",
+    "fmt": "{:<0}",
+    "out": "\u001b[31mhello\u001b[0m"
+  },
+  {
+    "colorized": false,
+    "colorterm": "truecolor",
+    "expr": "\"hello\".red()",
+    "fmt": "{:<0}",
+    "out": "hello"
+  },
+  {
+    "colorized": true,
+    "colorterm": "truecolor",
+    "expr": "\"hello\".bold().on_blue()",
+    "fmt": "{:>10}",
+    "out": "\u001b[1;44m     hello\u001b[0m"
+  },
+  {
+    "colorized": false,
+    "colorterm": "truecolor",
+    "expr": "\"hello\".bold().on_blue()",
+    "fmt": "{:>10}",
+    "out": "     hello"
+  },
+  {
+    "colorized": true,
+    "colorterm": "truecolor",
+    "expr": "\"hello\".bold().on_blue()",
+    "fmt": "{:<10}",
+    "out": "\u001b[1;44mhello     \u001b[0m"
+  },
+  {
+    "colorized": false,
+    "colorterm": "truecolor",
+    "expr": "\"hello\".bold().on_blue()",
+    "fmt": "{:<10}",
+    "out": "hello     "
+  },
+  {
+    "colorized": true,
+    "colorterm": "truecolor",
+    "expr": "\"hello\".bold().on_blue()",
+    "fmt": "{:^9}",
+    "out": "\u001b[1;44m  hello  \u001b[0m"
+  },
+  {
+    "colorized": false,
+    "colorterm": "truecolor",
+    "expr": "\"hello\".bold().on_blue()",
+    "fmt": "{:^9}",
+    "out": "  hello  "
+  },
+  {
+    "colorized": true,
+    "colorterm": "truecolor",
+    "expr": "\"hello\".bold().on_blue()",
+    "fmt": "{:.3}",
+    "out": "\u001b[1;44mhel\u001b[0m"
+  },
+  {
+    "colorized": false,
+    "colorterm": "truecolor",
+    "expr": "\"hello\".bold().on_blue()",
+    "fmt": "{:.3}",
+    "out": "hel"
+  },
+  {
+    "colorized": true,
+    "colorterm": "truecolor",
+    "expr": "\"hello\".bold().on_blue()",
+    "fmt": "{:-<12.2}",
+    "out": "\u001b[1;44mhe----------\u001b[0m"
+  },
+  {
+    "colorized": false,
+    "colorterm": "truecolor",
+    "expr": "\"hello\".bold().on_blue()",
+    "fmt": "{:-<12.2}",
+    "out": "he----------"
+  },
+  {
+    "colorized": true,
+    "colorterm": "truecolor",
+    "expr": "\"hello\".bold().on_blue()",
+    "fmt": "{:10}",
+    "out": "\u001b[1;44mhello     \u001b[0m"
+  },
+  {
+    "colorized": false,
+    "colorterm": "truecolor",
+    "expr": "\"hello\".bold().on_blue()",
+    "fmt": "{:10}",
+    "out": "hello     "
+  },
+  {
+    "colorized": true,
+    "colorterm": "truecolor",
+    "expr": "ColoredString::from(\"hello\")",
+    "fmt": "{:>10}",
+    "out": "     hello"
+  },
+  {
+    "colorized": false,
+    "colorterm": "truecolor",
+    "expr": "ColoredString::from(\"hello\")",
+    "fmt": "{:>10}",
+    "out": "     hello"
+  },
+  {
+    "colorized": true,
+    "colorterm": "truecolor",
+    "expr": "ColoredString::from(\"hello\")",
+    "fmt": "{:<10}",
+    "out": "hello     "
+  },
+  {
+    "colorized": false,
+    "colorterm": "truecolor",
+    "expr": "ColoredString::from(\"hello\")",
+    "fmt": "{:<10}",
+    "out": "hello     "
+  },
+  {
+    "colorized": true,
+    "colorterm": "truecolor",
+    "expr": "ColoredString::from(\"hello\")",
+    "fmt": "{:^9}",
+    "out": "  hello  "
+  },
+  {
+    "colorized": false,
+    "colorterm": "truecolor",
+    "expr": "ColoredString::from(\"hello\")",
+    "fmt": "{:^9}",
+    "out": "  hello  "
+  },
+  {
+    "colorized": true,
+    "colorterm": "truecolor",
+    "expr": "ColoredString::from(\"hello\")",
+    "fmt": "{:.3}",
+    "out": "hel"
+  },
+  {
+    "colorized": false,
+    "colorterm": "truecolor",
+    "expr": "ColoredString::from(\"hello\")",
+    "fmt": "{:.3}",
+    "out": "hel"
+  },
+  {
+    "colorized": true,
+    "colorterm": "truecolor",
+    "expr": "ColoredString::from(\"hello\")",
+    "fmt": "{:-<12.2}",
+    "out": "he----------"
+  },
+  {
+    "colorized": false,
+    "colorterm": "truecolor",
+    "expr": "ColoredString::from(\"hello\")",
+    "fmt": "{:-<12.2}",
+    "out": "he----------"
+  },
+  {
+    "colorized": true,
+    "colorterm": "truecolor",
+    "expr": "ColoredString::from(\"hello\")",
+    "fmt": "{:10}",
+    "out": "hello     "
+  },
+  {
+    "colorized": false,
+    "colorterm": "truecolor",
+    "expr": "ColoredString::from(\"hello\")",
+    "fmt": "{:10}",
+    "out": "hello     "
+  },
+  {
+    "colorized": true,
+    "colorterm": "truecolor",
+    "expr": "\"日本\".green()",
+    "fmt": "{:>6}",
+    "out": "\u001b[32m    日本\u001b[0m"
+  },
+  {
+    "colorized": false,
+    "colorterm": "truecolor",
+    "expr": "\"日本\".green()",
+    "fmt": "{:>6}",
+    "out": "    日本"
+  },
+  {
+    "colorized": true,
+    "colorterm": "truecolor",
+    "expr": "\"日本\".green()",
+    "fmt": "{:<6}",
+    "out": "\u001b[32m日本    \u001b[0m"
+  },
+  {
+    "colorized": false,
+    "colorterm": "truecolor",
+    "expr": "\"日本\".green()",
+    "fmt": "{:<6}",
+    "out": "日本    "
+  },
+  {
+    "colorized": true,
+    "colorterm": "truecolor",
+    "expr": "\"日本\".green()",
+    "fmt": "{:^6}",
+    "out": "\u001b[32m  日本  \u001b[0m"
+  },
+  {
+    "colorized": false,
+    "colorterm": "truecolor",
+    "expr": "\"日本\".green()",
+    "fmt": "{:^6}",
+    "out": "  日本  "
+  },
+  {
+    "colorized": true,
+    "colorterm": "truecolor",
+    "expr": "\"日本\".green()",
+    "fmt": "{:.1}",
+    "out": "\u001b[32m日\u001b[0m"
+  },
+  {
+    "colorized": false,
+    "colorterm": "truecolor",
+    "expr": "\"日本\".green()",
+    "fmt": "{:.1}",
+    "out": "日"
+  },
+  {
+    "colorized": true,
+    "colorterm": "truecolor",
+    "expr": "\"日本\".green()",
+    "fmt": "{:*^7.1}",
+    "out": "\u001b[32m***日***\u001b[0m"
+  },
+  {
+    "colorized": false,
+    "colorterm": "truecolor",
+    "expr": "\"日本\".green()",
+    "fmt": "{:*^7.1}",
+    "out": "***日***"
+  },
+  {
+    "colorized": true,
+    "colorterm": "truecolor",
+    "expr": "\"héllo\".red()",
+    "fmt": "{:>7}",
+    "out": "\u001b[31m  héllo\u001b[0m"
+  },
+  {
+    "colorized": false,
+    "colorterm": "truecolor",
+    "expr": "\"héllo\".red()",
+    "fmt": "{:>7}",
+    "out": "  héllo"
+  },
+  {
+    "colorized": true,
+    "colorterm": "truecolor",
+    "expr": "\"héllo\".red()",
+    "fmt": "{:.2}",
+    "out": "\u001b[31mhé\u001b[0m"
+  },
+  {
+    "colorized": false,
+    "colorterm": "truecolor",
+    "expr": "\"héllo\".red()",
+    "fmt": "{:.2}",
+    "out": "hé"
+  },
+  {
+    "colorized": true,
+    "colorterm": "truecolor",
+    "expr": "\"héllo\".red()",
+    "fmt": "{:=^9.3}",
+    "out": "\u001b[31m===hél===\u001b[0m"
+  },
+  {
+    "colorized": false,
+    "colorterm": "truecolor",
+    "expr": "\"héllo\".red()",
+    "fmt": "{:=^9.3}",
+    "out": "===hél==="
+  },
+  {
+    "colorized": true,
+    "colorterm": "truecolor",
+    "expr": "\"\".red()",
+    "fmt": "{:5}",
+    "out": "\u001b[31m     \u001b[0m"
+  },
+  {
+    "colorized": false,
+    "colorterm": "truecolor",
+    "expr": "\"\".red()",
+    "fmt": "{:5}",
+    "out": "     "
+  },
+  {
+    "colorized": true,
+    "colorterm": "truecolor",
+    "expr": "\"\".red()",
+    "fmt": "{:>3}",
+    "out": "\u001b[31m   \u001b[0m"
+  },
+  {
+    "colorized": false,
+    "colorterm": "truecolor",
+    "expr": "\"\".red()",
+    "fmt": "{:>3}",
+    "out": "   "
+  },
+  {
+    "colorized": true,
+    "colorterm": "truecolor",
+    "expr": "\"\".red()",
+    "fmt": "{:.2}",
+    "out": "\u001b[31m\u001b[0m"
+  },
+  {
+    "colorized": false,
+    "colorterm": "truecolor",
+    "expr": "\"\".red()",
+    "fmt": "{:.2}",
+    "out": ""
+  },
+  {
+    "colorized": true,
+    "colorterm": "truecolor",
+    "expr": "\"a\\x1b[0mb\".red()",
+    "fmt": "{:>12}",
+    "out": "\u001b[31m a\u001b[0m\u001b[31mb\u001b[0m"
+  },
+  {
+    "colorized": false,
+    "colorterm": "truecolor",
+    "expr": "\"a\\x1b[0mb\".red()",
+    "fmt": "{:>12}",
+    "out": "      a\u001b[0mb"
+  },
+  {
+    "colorized": true,
+    "colorterm": "truecolor",
+    "expr": "\"a\\x1b[0mb\".red()",
+    "fmt": "{:.3}",
+    "out": "\u001b[31ma\u001b[\u001b[0m"
+  },
+  {
+    "colorized": false,
+    "colorterm": "truecolor",
+    "expr": "\"a\\x1b[0mb\".red()",
+    "fmt": "{:.3}",
+    "out": "a\u001b["
+  },
+  {
+    "colorized": true,
+    "colorterm": "truecolor",
+    "expr": "\"a\\x1b[0mb\".red()",
+    "fmt": "{:<10}",
+    "out": "\u001b[31ma\u001b[0m\u001b[31mb\u001b[0m"
+  },
+  {
+    "colorized": false,
+    "colorterm": "truecolor",
+    "expr": "\"a\\x1b[0mb\".red()",
+    "fmt": "{:<10}",
+    "out": "a\u001b[0mb    "
+  },
+  {
+    "colorized": true,
+    "colorterm": "truecolor",
+    "expr": "\"hello\".truecolor(1, 2, 3).italic()",
+    "fmt": "{:>8}",
+    "out": "\u001b[3;38;2;1;2;3m   hello\u001b[0m"
+  },
+  {
+    "colorized": false,
+    "colorterm": "truecolor",
+    "expr": "\"hello\".truecolor(1, 2, 3).italic()",
+    "fmt": "{:>8}",
+    "out": "   hello"
+  },
+  {
+    "colorized": true,
+    "colorterm": "truecolor",
+    "expr": "\"hello\".truecolor(1, 2, 3).italic()",
+    "fmt": "{:.4}",
+    "out": "\u001b[3;38;2;1;2;3mhell\u001b[0m"
+  },
+  {
+    "colorized": false,
+    "colorterm": "truecolor",
+    "expr": "\"hello\".truecolor(1, 2, 3).italic()",
+    "fmt": "{:.4}",
+    "out": "hell"
+  },
+  {
+    "colorized": true,
+    "colorterm": "truecolor",
+    "expr": "\"a\".red()",
+    "fmt": "{:?}",
+    "out": "ColoredString { input: \"a\", fgcolor: Some(Red), bgcolor: None, style: Style(0) }"
+  },
+  {
+    "colorized": false,
+    "colorterm": "truecolor",
+    "expr": "\"a\".red()",
+    "fmt": "{:?}",
+    "out": "ColoredString { input: \"a\", fgcolor: Some(Red), bgcolor: None, style: Style(0) }"
+  },
+  {
+    "colorized": true,
+    "colorterm": "truecolor",
+    "expr": "\"a\".red().on_blue().bold()",
+    "fmt": "{:?}",
+    "out": "ColoredString { input: \"a\", fgcolor: Some(Red), bgcolor: Some(Blue), style: Style(1) }"
+  },
+  {
+    "colorized": false,
+    "colorterm": "truecolor",
+    "expr": "\"a\".red().on_blue().bold()",
+    "fmt": "{:?}",
+    "out": "ColoredString { input: \"a\", fgcolor: Some(Red), bgcolor: Some(Blue), style: Style(1) }"
+  },
+  {
+    "colorized": true,
+    "colorterm": "truecolor",
+    "expr": "\"a\".truecolor(1, 2, 3)",
+    "fmt": "{:?}",
+    "out": "ColoredString { input: \"a\", fgcolor: Some(TrueColor { r: 1, g: 2, b: 3 }), bgcolor: None, style: Style(0) }"
+  },
+  {
+    "colorized": false,
+    "colorterm": "truecolor",
+    "expr": "\"a\".truecolor(1, 2, 3)",
+    "fmt": "{:?}",
+    "out": "ColoredString { input: \"a\", fgcolor: Some(TrueColor { r: 1, g: 2, b: 3 }), bgcolor: None, style: Style(0) }"
+  },
+  {
+    "colorized": true,
+    "colorterm": "truecolor",
+    "expr": "\"a\".ansi_color(5)",
+    "fmt": "{:?}",
+    "out": "ColoredString { input: \"a\", fgcolor: Some(AnsiColor(5)), bgcolor: None, style: Style(0) }"
+  },
+  {
+    "colorized": false,
+    "colorterm": "truecolor",
+    "expr": "\"a\".ansi_color(5)",
+    "fmt": "{:?}",
+    "out": "ColoredString { input: \"a\", fgcolor: Some(AnsiColor(5)), bgcolor: None, style: Style(0) }"
+  },
+  {
+    "colorized": true,
+    "colorterm": "truecolor",
+    "expr": "\"a\".on_custom_color((7, 8, 9))",
+    "fmt": "{:?}",
+    "out": "ColoredString { input: \"a\", fgcolor: None, bgcolor: Some(TrueColor { r: 7, g: 8, b: 9 }), style: Style(0) }"
+  },
+  {
+    "colorized": false,
+    "colorterm": "truecolor",
+    "expr": "\"a\".on_custom_color((7, 8, 9))",
+    "fmt": "{:?}",
+    "out": "ColoredString { input: \"a\", fgcolor: None, bgcolor: Some(TrueColor { r: 7, g: 8, b: 9 }), style: Style(0) }"
+  },
+  {
+    "colorized": true,
+    "colorterm": "truecolor",
+    "expr": "ColoredString::default()",
+    "fmt": "{:?}",
+    "out": "ColoredString { input: \"\", fgcolor: None, bgcolor: None, style: Style(0) }"
+  },
+  {
+    "colorized": false,
+    "colorterm": "truecolor",
+    "expr": "ColoredString::default()",
+    "fmt": "{:?}",
+    "out": "ColoredString { input: \"\", fgcolor: None, bgcolor: None, style: Style(0) }"
+  },
+  {
+    "colorized": true,
+    "colorterm": "truecolor",
+    "expr": "\"q\\\"\\n\".italic()",
+    "fmt": "{:?}",
+    "out": "ColoredString { input: \"q\\\"\\n\", fgcolor: None, bgcolor: None, style: Style(8) }"
+  },
+  {
+    "colorized": false,
+    "colorterm": "truecolor",
+    "expr": "\"q\\\"\\n\".italic()",
+    "fmt": "{:?}",
+    "out": "ColoredString { input: \"q\\\"\\n\", fgcolor: None, bgcolor: None, style: Style(8) }"
+  },
+  {
+    "colorized": true,
+    "colorterm": "truecolor",
+    "expr": "\"a\\x1b[0mb\".red()",
+    "fmt": "{:?}",
+    "out": "ColoredString { input: \"a\\u{1b}[0mb\", fgcolor: Some(Red), bgcolor: None, style: Style(0) }"
+  },
+  {
+    "colorized": false,
+    "colorterm": "truecolor",
+    "expr": "\"a\\x1b[0mb\".red()",
+    "fmt": "{:?}",
+    "out": "ColoredString { input: \"a\\u{1b}[0mb\", fgcolor: Some(Red), bgcolor: None, style: Style(0) }"
+  },
+  {
+    "colorized": true,
+    "colorterm": "truecolor",
+    "expr": "Color::Red",
+    "fmt": "{:?}",
+    "out": "Red"
+  },
+  {
+    "colorized": false,
+    "colorterm": "truecolor",
+    "expr": "Color::Red",
+    "fmt": "{:?}",
+    "out": "Red"
+  },
+  {
+    "colorized": true,
+    "colorterm": "truecolor",
+    "expr": "Color::BrightWhite",
+    "fmt": "{:?}",
+    "out": "BrightWhite"
+  },
+  {
+    "colorized": false,
+    "colorterm": "truecolor",
+    "expr": "Color::BrightWhite",
+    "fmt": "{:?}",
+    "out": "BrightWhite"
+  },
+  {
+    "colorized": true,
+    "colorterm": "truecolor",
+    "expr": "Color::AnsiColor(42)",
+    "fmt": "{:?}",
+    "out": "AnsiColor(42)"
+  },
+  {
+    "colorized": false,
+    "colorterm": "truecolor",
+    "expr": "Color::AnsiColor(42)",
+    "fmt": "{:?}",
+    "out": "AnsiColor(42)"
+  },
+  {
+    "colorized": true,
+    "colorterm": "truecolor",
+    "expr": "Color::TrueColor { r: 1, g: 2, b: 3 }",
+    "fmt": "{:?}",
+    "out": "TrueColor { r: 1, g: 2, b: 3 }"
+  },
+  {
+    "colorized": false,
+    "colorterm": "truecolor",
+    "expr": "Color::TrueColor { r: 1, g: 2, b: 3 }",
+    "fmt": "{:?}",
+    "out": "TrueColor { r: 1, g: 2, b: 3 }"
+  },
+  {
+    "colorized": true,
+    "colorterm": "truecolor",
+    "expr": "Style::default()",
+    "fmt": "{:?}",
+    "out": "Style(0)"
+  },
+  {
+    "colorized": false,
+    "colorterm": "truecolor",
+    "expr": "Style::default()",
+    "fmt": "{:?}",
+    "out": "Style(0)"
+  },
+  {
+    "colorized": true,
+    "colorterm": "truecolor",
+    "expr": "Styles::Bold",
+    "fmt": "{:?}",
+    "out": "Bold"
+  },
+  {
+    "colorized": false,
+    "colorterm": "truecolor",
+    "expr": "Styles::Bold",
+    "fmt": "{:?}",
+    "out": "Bold"
+  },
+  {
+    "colorized": true,
+    "colorterm": "truecolor",
+    "expr": "Styles::Clear",
+    "fmt": "{:?}",
+    "out": "Clear"
+  },
+  {
+    "colorized": false,
+    "colorterm": "truecolor",
+    "expr": "Styles::Clear",
+    "fmt": "{:?}",
+    "out": "Clear"
+  },
+  {
+    "colorized": true,
+    "colorterm": "truecolor",
+    "expr": "CustomColor::new(1, 2, 3)",
+    "fmt": "{:?}",
+    "out": "CustomColor { r: 1, g: 2, b: 3 }"
+  },
+  {
+    "colorized": false,
+    "colorterm": "truecolor",
+    "expr": "CustomColor::new(1, 2, 3)",
+    "fmt": "{:?}",
+    "out": "CustomColor { r: 1, g: 2, b: 3 }"
+  },
+  {
+    "colorized": true,
+    "colorterm": "truecolor",
+    "expr": "Style::from(Styles::Strikethrough)",
+    "fmt": "{:?}",
+    "out": "Style(128)"
+  },
+  {
+    "colorized": false,
+    "colorterm": "truecolor",
+    "expr": "Style::from(Styles::Strikethrough)",
+    "fmt": "{:?}",
+    "out": "Style(128)"
+  },
+  {
+    "colorized": true,
+    "colorterm": "truecolor",
+    "expr": "!Style::default()",
+    "fmt": "{:?}",
+    "out": "Style(255)"
+  },
+  {
+    "colorized": false,
+    "colorterm": "truecolor",
+    "expr": "!Style::default()",
+    "fmt": "{:?}",
+    "out": "Style(255)"
+  },
+  {
+    "colorized": true,
+    "colorterm": "truecolor",
+    "expr": "\"a\".red().on_blue().bold()",
+    "fmt": "{:#?}",
+    "out": "ColoredString {\n    input: \"a\",\n    fgcolor: Some(\n        Red,\n    ),\n    bgcolor: Some(\n        Blue,\n    ),\n    style: Style(\n        1,\n    ),\n}"
+  },
+  {
+    "colorized": true,
+    "colorterm": "truecolor",
+    "expr": "Style::default()",
+    "fmt": "{:#?}",
+    "out": "Style(\n    0,\n)"
+  },
+  {
+    "colorized": true,
+    "colorterm": "truecolor",
+    "expr": "Color::TrueColor { r: 1, g: 2, b: 3 }",
+    "fmt": "{:#?}",
+    "out": "TrueColor {\n    r: 1,\n    g: 2,\n    b: 3,\n}"
+  },
+  {
+    "colorized": true,
+    "colorterm": "truecolor",
+    "expr": "CustomColor::new(1, 2, 3)",
+    "fmt": "{:#?}",
+    "out": "CustomColor {\n    r: 1,\n    g: 2,\n    b: 3,\n}"
+  },
+  {
+    "colorized": true,
+    "colorterm": "truecolor",
+    "expr": "\"a\".red()",
+    "fmt": "{:>60?}",
+    "out": "ColoredString { input: \"a\", fgcolor: Some(Red), bgcolor: None, style: Style(                                                           0) }"
+  },
+  {
+    "colorized": true,
+    "colorterm": "truecolor",
+    "expr": "Style::default()",
+    "fmt": "{:>12?}",
+    "out": "Style(           0)"
+  },
+  {
+    "colorized": true,
+    "colorterm": "truecolor",
+    "expr": "Color::Red",
+    "fmt": "{:>12?}",
+    "out": "Red"
+  },
+  {
+    "colorized": true,
+    "colorterm": "truecolor",
+    "expr": "Styles::Bold",
+    "fmt": "{:>12?}",
+    "out": "Bold"
+  },
+  {
+    "colorized": true,
+    "colorterm": "truecolor",
+    "expr": "Style::from(Styles::Clear)",
+    "fmt": "{:?}",
+    "out": "Style(0)"
+  },
+  {
+    "colorized": true,
+    "colorterm": "truecolor",
+    "expr": "Style::from(Styles::Bold)",
+    "fmt": "{:?}",
+    "out": "Style(1)"
+  },
+  {
+    "colorized": true,
+    "colorterm": "truecolor",
+    "expr": "Style::from(Styles::Dimmed)",
+    "fmt": "{:?}",
+    "out": "Style(64)"
+  },
+  {
+    "colorized": true,
+    "colorterm": "truecolor",
+    "expr": "Style::from(Styles::Underline)",
+    "fmt": "{:?}",
+    "out": "Style(2)"
+  },
+  {
+    "colorized": true,
+    "colorterm": "truecolor",
+    "expr": "Style::from(Styles::Reversed)",
+    "fmt": "{:?}",
+    "out": "Style(4)"
+  },
+  {
+    "colorized": true,
+    "colorterm": "truecolor",
+    "expr": "Style::from(Styles::Italic)",
+    "fmt": "{:?}",
+    "out": "Style(8)"
+  },
+  {
+    "colorized": true,
+    "colorterm": "truecolor",
+    "expr": "Style::from(Styles::Blink)",
+    "fmt": "{:?}",
+    "out": "Style(16)"
+  },
+  {
+    "colorized": true,
+    "colorterm": "truecolor",
+    "expr": "Style::from(Styles::Hidden)",
+    "fmt": "{:?}",
+    "out": "Style(32)"
+  },
+  {
+    "colorized": true,
+    "colorterm": "truecolor",
+    "expr": "Style::from(Styles::Strikethrough)",
+    "fmt": "{:?}",
+    "out": "Style(128)"
+  },
+  {
+    "colorized": true,
+    "colorterm": "truecolor",
+    "expr": "Style::from(&Styles::Italic)",
+    "fmt": "{:?}",
+    "out": "Style(8)"
+  },
+  {
+    "colorized": true,
+    "colorterm": "truecolor",
+    "expr": "!Styles::Clear",
+    "fmt": "{:?}",
+    "out": "Style(255)"
+  },
+  {
+    "colorized": true,
+    "colorterm": "truecolor",
+    "expr": "!Styles::Bold",
+    "fmt": "{:?}",
+    "out": "Style(254)"
+  },
+  {
+    "colorized": true,
+    "colorterm": "truecolor",
+    "expr": "!Styles::Dimmed",
+    "fmt": "{:?}",
+    "out": "Style(191)"
+  },
+  {
+    "colorized": true,
+    "colorterm": "truecolor",
+    "expr": "!Styles::Strikethrough",
+    "fmt": "{:?}",
+    "out": "Style(127)"
+  },
+  {
+    "colorized": true,
+    "colorterm": "truecolor",
+    "expr": "!&Styles::Underline",
+    "fmt": "{:?}",
+    "out": "Style(253)"
+  },
+  {
+    "colorized": true,
+    "colorterm": "truecolor",
+    "expr": "!Style::from(Styles::Bold)",
+    "fmt": "{:?}",
+    "out": "Style(254)"
+  },
+  {
+    "colorized": true,
+    "colorterm": "truecolor",
+    "expr": "!&Style::default()",
+    "fmt": "{:?}",
+    "out": "Style(255)"
+  },
+  {
+    "colorized": true,
+    "colorterm": "truecolor",
+    "expr": "Styles::Bold | Styles::Italic",
+    "fmt": "{:?}",
+    "out": "Style(9)"
+  },
+  {
+    "colorized": true,
+    "colorterm": "truecolor",
+    "expr": "Styles::Bold | Styles::Clear",
+    "fmt": "{:?}",
+    "out": "Style(1)"
+  },
+  {
+    "colorized": true,
+    "colorterm": "truecolor",
+    "expr": "Styles::Bold & Styles::Bold",
+    "fmt": "{:?}",
+    "out": "Style(1)"
+  },
+  {
+    "colorized": true,
+    "colorterm": "truecolor",
+    "expr": "Styles::Bold & Styles::Italic",
+    "fmt": "{:?}",
+    "out": "Style(0)"
+  },
+  {
+    "colorized": true,
+    "colorterm": "truecolor",
+    "expr": "Styles::Bold ^ Styles::Bold",
+    "fmt": "{:?}",
+    "out": "Style(0)"
+  },
+  {
+    "colorized": true,
+    "colorterm": "truecolor",
+    "expr": "Styles::Bold ^ Styles::Italic",
+    "fmt": "{:?}",
+    "out": "Style(9)"
+  },
+  {
+    "colorized": true,
+    "colorterm": "truecolor",
+    "expr": "(Styles::Bold | Styles::Italic) ^ Styles::Bold",
+    "fmt": "{:?}",
+    "out": "Style(8)"
+  },
+  {
+    "colorized": true,
+    "colorterm": "truecolor",
+    "expr": "!(Styles::Bold | Styles::Italic)",
+    "fmt": "{:?}",
+    "out": "Style(246)"
+  },
+  {
+    "colorized": true,
+    "colorterm": "truecolor",
+    "expr": "Styles::Bold | &Styles::Hidden",
+    "fmt": "{:?}",
+    "out": "Style(33)"
+  },
+  {
+    "colorized": true,
+    "colorterm": "truecolor",
+    "expr": "&Styles::Bold | Styles::Hidden",
+    "fmt": "{:?}",
+    "out": "Style(33)"
+  },
+  {
+    "colorized": true,
+    "colorterm": "truecolor",
+    "expr": "&Styles::Bold & &Styles::Bold",
+    "fmt": "{:?}",
+    "out": "Style(1)"
+  },
+  {
+    "colorized": true,
+    "colorterm": "truecolor",
+    "expr": "Styles::Underline | Style::from(Styles::Blink)",
+    "fmt": "{:?}",
+    "out": "Style(18)"
+  },
+  {
+    "colorized": true,
+    "colorterm": "truecolor",
+    "expr": "Styles::Underline & (Styles::Underline | Styles::Blink)",
+    "fmt": "{:?}",
+    "out": "Style(2)"
+  },
+  {
+    "colorized": true,
+    "colorterm": "truecolor",
+    "expr": "Styles::Underline ^ Style::default()",
+    "fmt": "{:?}",
+    "out": "Style(2)"
+  },
+  {
+    "colorized": true,
+    "colorterm": "truecolor",
+    "expr": "&Styles::Underline | &Style::default()",
+    "fmt": "{:?}",
+    "out": "Style(2)"
+  },
+  {
+    "colorized": true,
+    "colorterm": "truecolor",
+    "expr": "Style::from(Styles::Bold) | Styles::Italic",
+    "fmt": "{:?}",
+    "out": "Style(9)"
+  },
+  {
+    "colorized": true,
+    "colorterm": "truecolor",
+    "expr": "Style::from(Styles::Bold) | Style::from(Styles::Dimmed)",
+    "fmt": "{:?}",
+    "out": "Style(65)"
+  },
+  {
+    "colorized": true,
+    "colorterm": "truecolor",
+    "expr": "Style::from(Styles::Bold) & Style::from(Styles::Dimmed)",
+    "fmt": "{:?}",
+    "out": "Style(0)"
+  },
+  {
+    "colorized": true,
+    "colorterm": "truecolor",
+    "expr": "Style::from(Styles::Bold) ^ Style::from(Styles::Bold)",
+    "fmt": "{:?}",
+    "out": "Style(0)"
+  },
+  {
+    "colorized": true,
+    "colorterm": "truecolor",
+    "expr": "Style::from(Styles::Bold) | &Styles::Italic",
+    "fmt": "{:?}",
+    "out": "Style(9)"
+  },
+  {
+    "colorized": true,
+    "colorterm": "truecolor",
+    "expr": "&Style::from(Styles::Bold) | &Style::from(Styles::Hidden)",
+    "fmt": "{:?}",
+    "out": "Style(33)"
+  },
+  {
+    "colorized": true,
+    "colorterm": "truecolor",
+    "expr": "&Style::from(Styles::Bold) ^ Styles::Bold",
+    "fmt": "{:?}",
+    "out": "Style(0)"
+  },
+  {
+    "colorized": true,
+    "colorterm": "truecolor",
+    "expr": "Style::from(Styles::Bold) & &Styles::Bold",
+    "fmt": "{:?}",
+    "out": "Style(1)"
+  },
+  {
+    "colorized": true,
+    "colorterm": "truecolor",
+    "expr": "Style::default().bold()",
+    "fmt": "{:?}",
+    "out": "Style(1)"
+  },
+  {
+    "colorized": true,
+    "colorterm": "truecolor",
+    "expr": "Style::default().dimmed()",
+    "fmt": "{:?}",
+    "out": "Style(64)"
+  },
+  {
+    "colorized": true,
+    "colorterm": "truecolor",
+    "expr": "Style::default().underline()",
+    "fmt": "{:?}",
+    "out": "Style(2)"
+  },
+  {
+    "colorized": true,
+    "colorterm": "truecolor",
+    "expr": "Style::default().reversed()",
+    "fmt": "{:?}",
+    "out": "Style(4)"
+  },
+  {
+    "colorized": true,
+    "colorterm": "truecolor",
+    "expr": "Style::default().italic()",
+    "fmt": "{:?}",
+    "out": "Style(8)"
+  },
+  {
+    "colorized": true,
+    "colorterm": "truecolor",
+    "expr": "Style::default().blink()",
+    "fmt": "{:?}",
+    "out": "Style(16)"
+  },
+  {
+    "colorized": true,
+    "colorterm": "truecolor",
+    "expr": "Style::default().hidden()",
+    "fmt": "{:?}",
+    "out": "Style(32)"
+  },
+  {
+    "colorized": true,
+    "colorterm": "truecolor",
+    "expr": "Style::default().strikethrough()",
+    "fmt": "{:?}",
+    "out": "Style(128)"
+  },
+  {
+    "colorized": true,
+    "colorterm": "truecolor",
+    "expr": "Style::default().bold().dimmed().underline().reversed().italic().blink().hidden().strikethrough()",
+    "fmt": "{:?}",
+    "out": "Style(255)"
+  },
+  {
+    "colorized": true,
+    "colorterm": "truecolor",
+    "expr": "Style::from_iter([Styles::Bold, Styles::Italic, Styles::Strikethrough])",
+    "fmt": "{:?}",
+    "out": "Style(137)"
+  },
+  {
+    "colorized": true,
+    "colorterm": "truecolor",
+    "expr": "Style::from_iter(Vec::<Styles>::new())",
+    "fmt": "{:?}",
+    "out": "Style(0)"
+  },
+  {
+    "colorized": true,
+    "colorterm": "truecolor",
+    "expr": "Style::from_iter([Styles::Clear, Styles::Bold])",
+    "fmt": "{:?}",
+    "out": "Style(1)"
+  },
+  {
+    "colorized": true,
+    "colorterm": "truecolor",
+    "expr": "[Styles::Hidden, Styles::Hidden].into_iter().collect::<Style>()",
+    "fmt": "{:?}",
+    "out": "Style(32)"
+  },
+  {
+    "colorized": true,
+    "colorterm": "truecolor",
+    "expr": "{ let mut s = Style::default(); s.add(Styles::Italic); s }",
+    "fmt": "{:?}",
+    "out": "Style(8)"
+  },
+  {
+    "colorized": true,
+    "colorterm": "truecolor",
+    "expr": "{ let mut s = Style::from(Styles::Bold); s.add(Styles::Clear); s }",
+    "fmt": "{:?}",
+    "out": "Style(1)"
+  },
+  {
+    "colorized": true,
+    "colorterm": "truecolor",
+    "expr": "{ let mut s = Style::from(Styles::Bold); s.remove(Styles::Bold); s }",
+    "fmt": "{:?}",
+    "out": "Style(0)"
+  },
+  {
+    "colorized": true,
+    "colorterm": "truecolor",
+    "expr": "{ let mut s = Style::from(Styles::Bold); s.remove(Styles::Clear); s }",
+    "fmt": "{:?}",
+    "out": "Style(1)"
+  },
+  {
+    "colorized": true,
+    "colorterm": "truecolor",
+    "expr": "{ let mut s = Style::default(); s.remove(Styles::Bold); s }",
+    "fmt": "{:?}",
+    "out": "Style(0)"
+  },
+  {
+    "colorized": true,
+    "colorterm": "truecolor",
+    "expr": "{ let mut s = Style::from(Styles::Bold); s |= Styles::Hidden; s }",
+    "fmt": "{:?}",
+    "out": "Style(33)"
+  },
+  {
+    "colorized": true,
+    "colorterm": "truecolor",
+    "expr": "{ let mut s = Style::from(Styles::Bold); s |= &Styles::Hidden; s }",
+    "fmt": "{:?}",
+    "out": "Style(33)"
+  },
+  {
+    "colorized": true,
+    "colorterm": "truecolor",
+    "expr": "{ let mut s = Style::from(Styles::Bold); s |= Style::from(Styles::Blink); s }",
+    "fmt": "{:?}",
+    "out": "Style(17)"
+  },
+  {
+    "colorized": true,
+    "colorterm": "truecolor",
+    "expr": "{ let mut s = Style::from(Styles::Bold); s |= &Style::from(Styles::Blink); s }",
+    "fmt": "{:?}",
+    "out": "Style(17)"
+  },
+  {
+    "colorized": true,
+    "colorterm": "truecolor",
+    "expr": "{ let mut s = !Style::default(); s &= Styles::Bold; s }",
+    "fmt": "{:?}",
+    "out": "Style(1)"
+  },
+  {
+    "colorized": true,
+    "colorterm": "truecolor",
+    "expr": "{ let mut s = !Style::default(); s &= &Styles::Bold; s }",
+    "fmt": "{:?}",
+    "out": "Style(1)"
+  },
+  {
+    "colorized": true,
+    "colorterm": "truecolor",
+    "expr": "{\n    let mut s = !Style::default(); s &=\n    !Style::from_iter([Styles::Hidden, Styles::Strikethrough]); s\n}",
+    "fmt": "{:?}",
+    "out": "Style(95)"
+  },
+  {
+    "colorized": true,
+    "colorterm": "truecolor",
+    "expr": "{ let mut s = !Style::default(); s &= &Style::from(Styles::Italic); s }",
+    "fmt": "{:?}",
+    "out": "Style(8)"
+  },
+  {
+    "colorized": true,
+    "colorterm": "truecolor",
+    "expr": "{ let mut s = Style::from(Styles::Bold); s ^= Styles::Bold; s }",
+    "fmt": "{:?}",
+    "out": "Style(0)"
+  },
+  {
+    "colorized": true,
+    "colorterm": "truecolor",
+    "expr": "{ let mut s = Style::from(Styles::Bold); s ^= &Styles::Italic; s }",
+    "fmt": "{:?}",
+    "out": "Style(9)"
+  },
+  {
+    "colorized": true,
+    "colorterm": "truecolor",
+    "expr": "{ let mut s = Style::from(Styles::Bold); s ^= Style::from(Styles::Bold); s }",
+    "fmt": "{:?}",
+    "out": "Style(0)"
+  },
+  {
+    "colorized": true,
+    "colorterm": "truecolor",
+    "expr": "{\n    let mut s = Style::from(Styles::Bold); s ^=\n    &Style::from(Styles::Reversed); s\n}",
+    "fmt": "{:?}",
+    "out": "Style(5)"
+  },
+  {
+    "colorized": true,
+    "colorterm": "truecolor",
+    "expr": "Style::default().contains(Styles::Clear)",
+    "fmt": "{}",
+    "out": "true"
+  },
+  {
+    "colorized": true,
+    "colorterm": "truecolor",
+    "expr": "Style::from(Styles::Bold).contains(Styles::Clear)",
+    "fmt": "{}",
+    "out": "true"
+  },
+  {
+    "colorized": true,
+    "colorterm": "truecolor",
+    "expr": "Style::from(Styles::Bold).contains(Styles::Bold)",
+    "fmt": "{}",
+    "out": "true"
+  },
+  {
+    "colorized": true,
+    "colorterm": "truecolor",
+    "expr": "Style::from(Styles::Bold).contains(Styles::Italic)",
+    "fmt": "{}",
+    "out": "false"
+  },
+  {
+    "colorized": true,
+    "colorterm": "truecolor",
+    "expr": "(!Styles::Bold).contains(Styles::Bold)",
+    "fmt": "{}",
+    "out": "false"
+  },
+  {
+    "colorized": true,
+    "colorterm": "truecolor",
+    "expr": "(!Styles::Bold).contains(Styles::Strikethrough)",
+    "fmt": "{}",
+    "out": "true"
+  },
+  {
+    "colorized": true,
+    "colorterm": "truecolor",
+    "expr": "\"x\".bold().italic().style.contains(Styles::Italic)",
+    "fmt": "{}",
+    "out": "true"
+  },
+  {
+    "colorized": true,
+    "colorterm": "truecolor",
+    "expr": "\"x\".bold().italic().style().contains(Styles::Dimmed)",
+    "fmt": "{}",
+    "out": "false"
+  },
+  {
+    "colorized": true,
+    "colorterm": "truecolor",
+    "expr": "Style::default() == Style::from(Styles::Clear)",
+    "fmt": "{}",
+    "out": "true"
+  },
+  {
+    "colorized": true,
+    "colorterm": "truecolor",
+    "expr": "Styles::Bold == Styles::Bold",
+    "fmt": "{}",
+    "out": "true"
+  },
+  {
+    "colorized": true,
+    "colorterm": "truecolor",
+    "expr": "Styles::Bold == Styles::Italic",
+    "fmt": "{}",
+    "out": "false"
+  },
+  {
+    "colorized": true,
+    "colorterm": "truecolor",
+    "expr": "Style::default() == Style::default().bold()",
+    "fmt": "{}",
+    "out": "false"
+  },
+  {
+    "colorized": true,
+    "colorterm": "truecolor",
+    "expr": "{ let mut c = ColoredString::from(\"a\"); c.style = !Style::default(); c }",
+    "fmt": "{}",
+    "out": "\u001b[1;2;4;7;3;5;8;9ma\u001b[0m"
+  },
+  {
+    "colorized": false,
+    "colorterm": "truecolor",
+    "expr": "{ let mut c = ColoredString::from(\"a\"); c.style = !Style::default(); c }",
+    "fmt": "{}",
+    "out": "a"
+  },
+  {
+    "colorized": true,
+    "colorterm": "truecolor",
+    "expr": "{\n    let mut c = ColoredString::from(\"a\"); c.style = Styles::Bold |\n    Styles::Hidden; c\n}",
+    "fmt": "{}",
+    "out": "\u001b[1;8ma\u001b[0m"
+  },
+  {
+    "colorized": false,
+    "colorterm": "truecolor",
+    "expr": "{\n    let mut c = ColoredString::from(\"a\"); c.style = Styles::Bold |\n    Styles::Hidden; c\n}",
+    "fmt": "{}",
+    "out": "a"
+  },
+  {
+    "colorized": true,
+    "colorterm": "truecolor",
+    "expr": "{ let mut c = \"a\".blue(); c.style = Style::default().italic().dimmed(); c }",
+    "fmt": "{}",
+    "out": "\u001b[2;3;34ma\u001b[0m"
+  },
+  {
+    "colorized": false,
+    "colorterm": "truecolor",
+    "expr": "{ let mut c = \"a\".blue(); c.style = Style::default().italic().dimmed(); c }",
+    "fmt": "{}",
+    "out": "a"
+  },
+  {
+    "colorized": true,
+    "colorterm": "truecolor",
+    "expr": "{ let mut c = \"a\".red(); c.fgcolor = Some(Color::Blue); c }",
+    "fmt": "{}",
+    "out": "\u001b[34ma\u001b[0m"
+  },
+  {
+    "colorized": false,
+    "colorterm": "truecolor",
+    "expr": "{ let mut c = \"a\".red(); c.fgcolor = Some(Color::Blue); c }",
+    "fmt": "{}",
+    "out": "a"
+  },
+  {
+    "colorized": true,
+    "colorterm": "truecolor",
+    "expr": "{ let mut c = \"a\".red(); c.bgcolor = Some(Color::AnsiColor(1)); c }",
+    "fmt": "{}",
+    "out": "\u001b[48;5;1;31ma\u001b[0m"
+  },
+  {
+    "colorized": false,
+    "colorterm": "truecolor",
+    "expr": "{ let mut c = \"a\".red(); c.bgcolor = Some(Color::AnsiColor(1)); c }",
+    "fmt": "{}",
+    "out": "a"
+  },
+  {
+    "colorized": true,
+    "colorterm": "truecolor",
+    "expr": "{ let mut c = \"a\".red(); c.input = String::from(\"Blue\"); c }",
+    "fmt": "{}",
+    "out": "\u001b[31mBlue\u001b[0m"
+  },
+  {
+    "colorized": false,
+    "colorterm": "truecolor",
+    "expr": "{ let mut c = \"a\".red(); c.input = String::from(\"Blue\"); c }",
+    "fmt": "{}",
+    "out": "Blue"
+  },
+  {
+    "colorized": true,
+    "colorterm": "truecolor",
+    "expr": "{ let mut c = \"a\".red(); c.fgcolor = None; c }",
+    "fmt": "{}",
+    "out": "a"
+  },
+  {
+    "colorized": false,
+    "colorterm": "truecolor",
+    "expr": "{ let mut c = \"a\".red(); c.fgcolor = None; c }",
+    "fmt": "{}",
+    "out": "a"
+  },
+  {
+    "colorized": true,
+    "colorterm": "truecolor",
+    "expr": "{ let mut c = \"a\".red().on_blue().bold(); c.clear_fgcolor(); c }",
+    "fmt": "{}",
+    "out": "\u001b[1;44ma\u001b[0m"
+  },
+  {
+    "colorized": false,
+    "colorterm": "truecolor",
+    "expr": "{ let mut c = \"a\".red().on_blue().bold(); c.clear_fgcolor(); c }",
+    "fmt": "{}",
+    "out": "a"
+  },
+  {
+    "colorized": true,
+    "colorterm": "truecolor",
+    "expr": "{ let mut c = \"a\".red().on_blue().bold(); c.clear_bgcolor(); c }",
+    "fmt": "{}",
+    "out": "\u001b[1;31ma\u001b[0m"
+  },
+  {
+    "colorized": false,
+    "colorterm": "truecolor",
+    "expr": "{ let mut c = \"a\".red().on_blue().bold(); c.clear_bgcolor(); c }",
+    "fmt": "{}",
+    "out": "a"
+  },
+  {
+    "colorized": true,
+    "colorterm": "truecolor",
+    "expr": "{ let mut c = \"a\".red().on_blue().bold(); c.clear_style(); c }",
+    "fmt": "{}",
+    "out": "\u001b[44;31ma\u001b[0m"
+  },
+  {
+    "colorized": false,
+    "colorterm": "truecolor",
+    "expr": "{ let mut c = \"a\".red().on_blue().bold(); c.clear_style(); c }",
+    "fmt": "{}",
+    "out": "a"
+  },
+  {
+    "colorized": true,
+    "colorterm": "truecolor",
+    "expr": "{ let mut c = \"abc\".red(); c.make_ascii_uppercase(); c }",
+    "fmt": "{}",
+    "out": "\u001b[31mABC\u001b[0m"
+  },
+  {
+    "colorized": false,
+    "colorterm": "truecolor",
+    "expr": "{ let mut c = \"abc\".red(); c.make_ascii_uppercase(); c }",
+    "fmt": "{}",
+    "out": "ABC"
+  },
+  {
+    "colorized": true,
+    "colorterm": "truecolor",
+    "expr": "\"a\".red().is_plain()",
+    "fmt": "{}",
+    "out": "false"
+  },
+  {
+    "colorized": true,
+    "colorterm": "truecolor",
+    "expr": "\"a\".bold().is_plain()",
+    "fmt": "{}",
+    "out": "false"
+  },
+  {
+    "colorized": true,
+    "colorterm": "truecolor",
+    "expr": "\"a\".on_red().is_plain()",
+    "fmt": "{}",
+    "out": "false"
+  },
+  {
+    "colorized": true,
+    "colorterm": "truecolor",
+    "expr": "\"a\".red().clear().is_plain()",
+    "fmt": "{}",
+    "out": "true"
+  },
+  {
+    "colorized": true,
+    "colorterm": "truecolor",
+    "expr": "ColoredString::from(\"a\").is_plain()",
+    "fmt": "{}",
+    "out": "true"
+  },
+  {
+    "colorized": true,
+    "colorterm": "truecolor",
+    "expr": "ColoredString::default().is_plain()",
+    "fmt": "{}",
+    "out": "true"
+  },
+  {
+    "colorized": true,
+    "colorterm": "truecolor",
+    "expr": "\"a\".red() == \"a\".red()",
+    "fmt": "{}",
+    "out": "true"
+  },
+  {
+    "colorized": true,
+    "colorterm": "truecolor",
+    "expr": "\"a\".red() == \"a\".blue()",
+    "fmt": "{}",
+    "out": "false"
+  },
+  {
+    "colorized": true,
+    "colorterm": "truecolor",
+    "expr": "\"a\".red().blue() == \"a\".blue()",
+    "fmt": "{}",
+    "out": "true"
+  },
+  {
+    "colorized": true,
+    "colorterm": "truecolor",
+    "expr": "\"a\".bold().clear() == ColoredString::from(\"a\")",
+    "fmt": "{}",
+    "out": "true"
+  },
+  {
+    "colorized": true,
+    "colorterm": "truecolor",
+    "expr": "&*\"abc\".red() == \"abc\"",
+    "fmt": "{}",
+    "out": "true"
+  },
+  {
+    "colorized": true,
+    "colorterm": "truecolor",
+    "expr": "\"abc\".red().len()",
+    "fmt": "{}",
+    "out": "3"
+  },
+  {
+    "colorized": true,
+    "colorterm": "truecolor",
+    "expr": "\"abc\".red().to_uppercase()",
+    "fmt": "{}",
+    "out": "ABC"
+  },
+  {
+    "colorized": true,
+    "colorterm": "truecolor",
+    "expr": "\"a\".reverse() == \"a\".reversed()",
+    "fmt": "{}",
+    "out": "true"
+  },
+  {
+    "colorized": true,
+    "colorterm": "truecolor",
+    "expr": "\"a\".purple() == \"a\".magenta()",
+    "fmt": "{}",
+    "out": "true"
+  },
+  {
+    "colorized": true,
+    "colorterm": "truecolor",
+    "expr": "CustomColor::from((1, 2, 3)) == CustomColor::new(1, 2, 3)",
+    "fmt": "{}",
+    "out": "true"
+  },
+  {
+    "colorized": true,
+    "colorterm": "truecolor",
+    "expr": "\"a\".normal() == \"a\".clear()",
+    "fmt": "{}",
+    "out": "true"
+  },
+  {
+    "colorized": true,
+    "colorterm": "truecolor",
+    "expr": "\"a\".red().fgcolor()",
+    "fmt": "{:?}",
+    "out": "Some(Red)"
+  },
+  {
+    "colorized": true,
+    "colorterm": "truecolor",
+    "expr": "\"a\".red().bgcolor()",
+    "fmt": "{:?}",
+    "out": "None"
+  },
+  {
+    "colorized": true,
+    "colorterm": "truecolor",
+    "expr": "\"a\".on_red().bgcolor()",
+    "fmt": "{:?}",
+    "out": "Some(Red)"
+  },
+  {
+    "colorized": true,
+    "colorterm": "truecolor",
+    "expr": "\"a\".bold().style()",
+    "fmt": "{:?}",
+    "out": "Style(1)"
+  },
+  {
+    "colorized": true,
+    "colorterm": "truecolor",
+    "expr": "\"\".blue().clear().fgcolor()",
+    "fmt": "{:?}",
+    "out": "None"
+  },
+  {
+    "colorized": true,
+    "colorterm": "truecolor",
+    "expr": "\"a\".red().fgcolor",
+    "fmt": "{:?}",
+    "out": "Some(Red)"
+  },
+  {
+    "colorized": true,
+    "colorterm": "truecolor",
+    "expr": "\"a\".red().to_string()",
+    "fmt": "{:?}",
+    "out": "\"\\u{1b}[31ma\\u{1b}[0m\""
+  },
+  {
+    "colorized": true,
+    "colorterm": "truecolor",
+    "expr": "{ let e: Box<dyn std::error::Error> = \"boom\".red().into(); e.to_string() }",
+    "fmt": "{:?}",
+    "out": "\"\\u{1b}[31mboom\\u{1b}[0m\""
+  },
+  {
+    "colorized": false,
+    "colorterm": "truecolor",
+    "expr": "\"a\".red().to_string()",
+    "fmt": "{:?}",
+    "out": "\"a\""
+  },
+  {
+    "colorized": false,
+    "colorterm": "truecolor",
+    "expr": "{ let e: Box<dyn std::error::Error> = \"boom\".red().into(); e }",
+    "fmt": "{}",
+    "out": "boom"
+  },
+  {
+    "colorized": true,
+    "colorterm": "truecolor",
+    "expr": "{ let e: Box<dyn std::error::Error> = \"boom\".red().into(); e }",
+    "fmt": "{}",
+    "out": "\u001b[31mboom\u001b[0m"
+  },
+  {
+    "colorized": true,
+    "colorterm": "truecolor",
+    "expr": "{ let e: Box<dyn std::error::Error> = \"boom\".red().into(); e }",
+    "fmt": "{:?}",
+    "out": "\u001b[31mboom\u001b[0m"
+  },
+  {
+    "colorized": true,
+    "colorterm": "truecolor",
+    "expr": "{ let e: Box<dyn std::error::Error> = \"boom\".red().into(); e }",
+    "fmt": "{:>10}|",
+    "out": "\u001b[31mboom\u001b[0m|"
+  },
+  {
+    "colorized": true,
+    "colorterm": "truecolor",
+    "expr": "\"black\".parse::<Color>()",
+    "fmt": "{:?}",
+    "out": "Ok(Black)"
+  },
+  {
+    "colorized": true,
+    "colorterm": "truecolor",
+    "expr": "\"red\".parse::<Color>()",
+    "fmt": "{:?}",
+    "out": "Ok(Red)"
+  },
+  {
+    "colorized": true,
+    "colorterm": "truecolor",
+    "expr": "\"green\".parse::<Color>()",
+    "fmt": "{:?}",
+    "out": "Ok(Green)"
+  },
+  {
+    "colorized": true,
+    "colorterm": "truecolor",
+    "expr": "\"yellow\".parse::<Color>()",
+    "fmt": "{:?}",
+    "out": "Ok(Yellow)"
+  },
+  {
+    "colorized": true,
+    "colorterm": "truecolor",
+    "expr": "\"blue\".parse::<Color>()",
+    "fmt": "{:?}",
+    "out": "Ok(Blue)"
+  },
+  {
+    "colorized": true,
+    "colorterm": "truecolor",
+    "expr": "\"magenta\".parse::<Color>()",
+    "fmt": "{:?}",
+    "out": "Ok(Magenta)"
+  },
+  {
+    "colorized": true,
+    "colorterm": "truecolor",
+    "expr": "\"purple\".parse::<Color>()",
+    "fmt": "{:?}",
+    "out": "Ok(Magenta)"
+  },
+  {
+    "colorized": true,
+    "colorterm": "truecolor",
+    "expr": "\"cyan\".parse::<Color>()",
+    "fmt": "{:?}",
+    "out": "Ok(Cyan)"
+  },
+  {
+    "colorized": true,
+    "colorterm": "truecolor",
+    "expr": "\"white\".parse::<Color>()",
+    "fmt": "{:?}",
+    "out": "Ok(White)"
+  },
+  {
+    "colorized": true,
+    "colorterm": "truecolor",
+    "expr": "\"grey\".parse::<Color>()",
+    "fmt": "{:?}",
+    "out": "Err(())"
+  },
+  {
+    "colorized": true,
+    "colorterm": "truecolor",
+    "expr": "\"gray\".parse::<Color>()",
+    "fmt": "{:?}",
+    "out": "Err(())"
+  },
+  {
+    "colorized": true,
+    "colorterm": "truecolor",
+    "expr": "\"bright black\".parse::<Color>()",
+    "fmt": "{:?}",
+    "out": "Ok(BrightBlack)"
+  },
+  {
+    "colorized": true,
+    "colorterm": "truecolor",
+    "expr": "\"bright red\".parse::<Color>()",
+    "fmt": "{:?}",
+    "out": "Ok(BrightRed)"
+  },
+  {
+    "colorized": true,
+    "colorterm": "truecolor",
+    "expr": "\"bright green\".parse::<Color>()",
+    "fmt": "{:?}",
+    "out": "Ok(BrightGreen)"
+  },
+  {
+    "colorized": true,
+    "colorterm": "truecolor",
+    "expr": "\"bright yellow\".parse::<Color>()",
+    "fmt": "{:?}",
+    "out": "Ok(BrightYellow)"
+  },
+  {
+    "colorized": true,
+    "colorterm": "truecolor",
+    "expr": "\"bright blue\".parse::<Color>()",
+    "fmt": "{:?}",
+    "out": "Ok(BrightBlue)"
+  },
+  {
+    "colorized": true,
+    "colorterm": "truecolor",
+    "expr": "\"bright magenta\".parse::<Color>()",
+    "fmt": "{:?}",
+    "out": "Ok(BrightMagenta)"
+  },
+  {
+    "colorized": true,
+    "colorterm": "truecolor",
+    "expr": "\"bright purple\".parse::<Color>()",
+    "fmt": "{:?}",
+    "out": "Err(())"
+  },
+  {
+    "colorized": true,
+    "colorterm": "truecolor",
+    "expr": "\"bright cyan\".parse::<Color>()",
+    "fmt": "{:?}",
+    "out": "Ok(BrightCyan)"
+  },
+  {
+    "colorized": true,
+    "colorterm": "truecolor",
+    "expr": "\"bright white\".parse::<Color>()",
+    "fmt": "{:?}",
+    "out": "Ok(BrightWhite)"
+  },
+  {
+    "colorized": true,
+    "colorterm": "truecolor",
+    "expr": "\"bright_red\".parse::<Color>()",
+    "fmt": "{:?}",
+    "out": "Err(())"
+  },
+  {
+    "colorized": true,
+    "colorterm": "truecolor",
+    "expr": "\"brightred\".parse::<Color>()",
+    "fmt": "{:?}",
+    "out": "Err(())"
+  },
+  {
+    "colorized": true,
+    "colorterm": "truecolor",
+    "expr": "\"bright-red\".parse::<Color>()",
+    "fmt": "{:?}",
+    "out": "Err(())"
+  },
+  {
+    "colorized": true,
+    "colorterm": "truecolor",
+    "expr": "\"BRIGHT RED\".parse::<Color>()",
+    "fmt": "{:?}",
+    "out": "Ok(BrightRed)"
+  },
+  {
+    "colorized": true,
+    "colorterm": "truecolor",
+    "expr": "\"Bright Red\".parse::<Color>()",
+    "fmt": "{:?}",
+    "out": "Ok(BrightRed)"
+  },
+  {
+    "colorized": true,
+    "colorterm": "truecolor",
+    "expr": "\"bright  red\".parse::<Color>()",
+    "fmt": "{:?}",
+    "out": "Err(())"
+  },
+  {
+    "colorized": true,
+    "colorterm": "truecolor",
+    "expr": "\" red\".parse::<Color>()",
+    "fmt": "{:?}",
+    "out": "Err(())"
+  },
+  {
+    "colorized": true,
+    "colorterm": "truecolor",
+    "expr": "\"red \".parse::<Color>()",
+    "fmt": "{:?}",
+    "out": "Err(())"
+  },
+  {
+    "colorized": true,
+    "colorterm": "truecolor",
+    "expr": "\"RED\".parse::<Color>()",
+    "fmt": "{:?}",
+    "out": "Ok(Red)"
+  },
+  {
+    "colorized": true,
+    "colorterm": "truecolor",
+    "expr": "\"rEd\".parse::<Color>()",
+    "fmt": "{:?}",
+    "out": "Ok(Red)"
+  },
+  {
+    "colorized": true,
+    "colorterm": "truecolor",
+    "expr": "\"Purple\".parse::<Color>()",
+    "fmt": "{:?}",
+    "out": "Ok(Magenta)"
+  },
+  {
+    "colorized": true,
+    "colorterm": "truecolor",
+    "expr": "\"\".parse::<Color>()",
+    "fmt": "{:?}",
+    "out": "Err(())"
+  },
+  {
+    "colorized": true,
+    "colorterm": "truecolor",
+    "expr": "\"zorglub\".parse::<Color>()",
+    "fmt": "{:?}",
+    "out": "Err(())"
+  },
+  {
+    "colorized": true,
+    "colorterm": "truecolor",
+    "expr": "\"orange\".parse::<Color>()",
+    "fmt": "{:?}",
+    "out": "Err(())"
+  },
+  {
+    "colorized": true,
+    "colorterm": "truecolor",
+    "expr": "\"normal\".parse::<Color>()",
+    "fmt": "{:?}",
+    "out": "Err(())"
+  },
+  {
+    "colorized": true,
+    "colorterm": "truecolor",
+    "expr": "\"#000000\".parse::<Color>()",
+    "fmt": "{:?}",
+    "out": "Ok(TrueColor { r: 0, g: 0, b: 0 })"
+  },
+  {
+    "colorized": true,
+    "colorterm": "truecolor",
+    "expr": "\"#ffffff\".parse::<Color>()",
+    "fmt": "{:?}",
+    "out": "Ok(TrueColor { r: 255, g: 255, b: 255 })"
+  },
+  {
+    "colorized": true,
+    "colorterm": "truecolor",
+    "expr": "\"#0057B7\".parse::<Color>()",
+    "fmt": "{:?}",
+    "out": "Ok(TrueColor { r: 0, g: 87, b: 183 })"
+  },
+  {
+    "colorized": true,
+    "colorterm": "truecolor",
+    "expr": "\"#aBcDeF\".parse::<Color>()",
+    "fmt": "{:?}",
+    "out": "Ok(TrueColor { r: 171, g: 205, b: 239 })"
+  },
+  {
+    "colorized": true,
+    "colorterm": "truecolor",
+    "expr": "\"#fd0\".parse::<Color>()",
+    "fmt": "{:?}",
+    "out": "Ok(TrueColor { r: 255, g: 221, b: 0 })"
+  },
+  {
+    "colorized": true,
+    "colorterm": "truecolor",
+    "expr": "\"#FD0\".parse::<Color>()",
+    "fmt": "{:?}",
+    "out": "Ok(TrueColor { r: 255, g: 221, b: 0 })"
+  },
+  {
+    "colorized": true,
+    "colorterm": "truecolor",
+    "expr": "\"#abc\".parse::<Color>()",
+    "fmt": "{:?}",
+    "out": "Ok(TrueColor { r: 170, g: 187, b: 204 })"
+  },
+  {
+    "colorized": true,
+    "colorterm": "truecolor",
+    "expr": "\"#12\".parse::<Color>()",
+    "fmt": "{:?}",
+    "out": "Err(())"
+  },
+  {
+    "colorized": true,
+    "colorterm": "truecolor",
+    "expr": "\"#1234\".parse::<Color>()",
+    "fmt": "{:?}",
+    "out": "Err(())"
+  },
+  {
+    "colorized": true,
+    "colorterm": "truecolor",
+    "expr": "\"#12345\".parse::<Color>()",
+    "fmt": "{:?}",
+    "out": "Err(())"
+  },
+  {
+    "colorized": true,
+    "colorterm": "truecolor",
+    "expr": "\"#1234567\".parse::<Color>()",
+    "fmt": "{:?}",
+    "out": "Err(())"
+  },
+  {
+    "colorized": true,
+    "colorterm": "truecolor",
+    "expr": "\"#gggggg\".parse::<Color>()",
+    "fmt": "{:?}",
+    "out": "Err(())"
+  },
+  {
+    "colorized": true,
+    "colorterm": "truecolor",
+    "expr": "\"#ggg\".parse::<Color>()",
+    "fmt": "{:?}",
+    "out": "Err(())"
+  },
+  {
+    "colorized": true,
+    "colorterm": "truecolor",
+    "expr": "\"0057B7\".parse::<Color>()",
+    "fmt": "{:?}",
+    "out": "Err(())"
+  },
+  {
+    "colorized": true,
+    "colorterm": "truecolor",
+    "expr": "\"#\".parse::<Color>()",
+    "fmt": "{:?}",
+    "out": "Err(())"
+  },
+  {
+    "colorized": true,
+    "colorterm": "truecolor",
+    "expr": "\"##fd0\".parse::<Color>()",
+    "fmt": "{:?}",
+    "out": "Err(())"
+  },
+  {
+    "colorized": true,
+    "colorterm": "truecolor",
+    "expr": "\"#fd0 \".parse::<Color>()",
+    "fmt": "{:?}",
+    "out": "Err(())"
+  },
+  {
+    "colorized": true,
+    "colorterm": "truecolor",
+    "expr": "\"#+1+2+3\".parse::<Color>()",
+    "fmt": "{:?}",
+    "out": "Ok(TrueColor { r: 1, g: 2, b: 3 })"
+  },
+  {
+    "colorized": true,
+    "colorterm": "truecolor",
+    "expr": "\"#+f+f+f\".parse::<Color>()",
+    "fmt": "{:?}",
+    "out": "Ok(TrueColor { r: 15, g: 15, b: 15 })"
+  },
+  {
+    "colorized": true,
+    "colorterm": "truecolor",
+    "expr": "\"#-1-2-3\".parse::<Color>()",
+    "fmt": "{:?}",
+    "out": "Err(())"
+  },
+  {
+    "colorized": true,
+    "colorterm": "truecolor",
+    "expr": "\"#+12\".parse::<Color>()",
+    "fmt": "{:?}",
+    "out": "Err(())"
+  },
+  {
+    "colorized": true,
+    "colorterm": "truecolor",
+    "expr": "\"#00ff00ff\".parse::<Color>()",
+    "fmt": "{:?}",
+    "out": "Err(())"
+  },
+  {
+    "colorized": true,
+    "colorterm": "truecolor",
+    "expr": "\"9\".parse::<Color>()",
+    "fmt": "{:?}",
+    "out": "Err(())"
+  },
+  {
+    "colorized": true,
+    "colorterm": "truecolor",
+    "expr": "\"rgb(1,2,3)\".parse::<Color>()",
+    "fmt": "{:?}",
+    "out": "Err(())"
+  },
+  {
+    "colorized": true,
+    "colorterm": "truecolor",
+    "expr": "\"#éé\".parse::<Color>()",
+    "fmt": "{:?}",
+    "out": "Err(())"
+  },
+  {
+    "colorized": true,
+    "colorterm": "truecolor",
+    "expr": "\"#abécd\".parse::<Color>()",
+    "fmt": "{:?}",
+    "out": "Err(())"
+  },
+  {
+    "colorized": true,
+    "colorterm": "truecolor",
+    "expr": "Color::from(\"red\")",
+    "fmt": "{:?}",
+    "out": "Red"
+  },
+  {
+    "colorized": true,
+    "colorterm": "truecolor",
+    "expr": "Color::from(\"bright blue\")",
+    "fmt": "{:?}",
+    "out": "BrightBlue"
+  },
+  {
+    "colorized": true,
+    "colorterm": "truecolor",
+    "expr": "Color::from(\"grey\")",
+    "fmt": "{:?}",
+    "out": "White"
+  },
+  {
+    "colorized": true,
+    "colorterm": "truecolor",
+    "expr": "Color::from(\"bright_red\")",
+    "fmt": "{:?}",
+    "out": "White"
+  },
+  {
+    "colorized": true,
+    "colorterm": "truecolor",
+    "expr": "Color::from(\"\")",
+    "fmt": "{:?}",
+    "out": "White"
+  },
+  {
+    "colorized": true,
+    "colorterm": "truecolor",
+    "expr": "Color::from(\"#010203\")",
+    "fmt": "{:?}",
+    "out": "TrueColor { r: 1, g: 2, b: 3 }"
+  },
+  {
+    "colorized": true,
+    "colorterm": "truecolor",
+    "expr": "Color::from(\"#12\")",
+    "fmt": "{:?}",
+    "out": "White"
+  },
+  {
+    "colorized": true,
+    "colorterm": "truecolor",
+    "expr": "Color::from(String::from(\"cyan\"))",
+    "fmt": "{:?}",
+    "out": "Cyan"
+  },
+  {
+    "colorized": true,
+    "colorterm": "truecolor",
+    "expr": "Color::from(String::from(\"nope\"))",
+    "fmt": "{:?}",
+    "out": "White"
+  },
+  {
+    "colorized": true,
+    "colorterm": "truecolor",
+    "expr": "Color::from(String::from(\"#fff\"))",
+    "fmt": "{:?}",
+    "out": "TrueColor { r: 255, g: 255, b: 255 }"
+  },
+  {
+    "colorized": true,
+    "colorterm": "truecolor",
+    "expr": "Color::Black.to_fg_str()",
+    "fmt": "{}",
+    "out": "30"
+  },
+  {
+    "colorized": true,
+    "colorterm": "truecolor",
+    "expr": "Color::Red.to_fg_str()",
+    "fmt": "{}",
+    "out": "31"
+  },
+  {
+    "colorized": true,
+    "colorterm": "truecolor",
+    "expr": "Color::Green.to_fg_str()",
+    "fmt": "{}",
+    "out": "32"
+  },
+  {
+    "colorized": true,
+    "colorterm": "truecolor",
+    "expr": "Color::Yellow.to_fg_str()",
+    "fmt": "{}",
+    "out": "33"
+  },
+  {
+    "colorized": true,
+    "colorterm": "truecolor",
+    "expr": "Color::Blue.to_fg_str()",
+    "fmt": "{}",
+    "out": "34"
+  },
+  {
+    "colorized": true,
+    "colorterm": "truecolor",
+    "expr": "Color::Magenta.to_fg_str()",
+    "fmt": "{}",
+    "out": "35"
+  },
+  {
+    "colorized": true,
+    "colorterm": "truecolor",
+    "expr": "Color::Cyan.to_fg_str()",
+    "fmt": "{}",
+    "out": "36"
+  },
+  {
+    "colorized": true,
+    "colorterm": "truecolor",
+    "expr": "Color::White.to_fg_str()",
+    "fmt": "{}",
+    "out": "37"
+  },
+  {
+    "colorized": true,
+    "colorterm": "truecolor",
+    "expr": "Color::BrightBlack.to_fg_str()",
+    "fmt": "{}",
+    "out": "90"
+  },
+  {
+    "colorized": true,
+    "colorterm": "truecolor",
+    "expr": "Color::BrightRed.to_fg_str()",
+    "fmt": "{}",
+    "out": "91"
+  },
+  {
+    "colorized": true,
+    "colorterm": "truecolor",
+    "expr": "Color::BrightGreen.to_fg_str()",
+    "fmt": "{}",
+    "out": "92"
+  },
+  {
+    "colorized": true,
+    "colorterm": "truecolor",
+    "expr": "Color::BrightYellow.to_fg_str()",
+    "fmt": "{}",
+    "out": "93"
+  },
+  {
+    "colorized": true,
+    "colorterm": "truecolor",
+    "expr": "Color::BrightBlue.to_fg_str()",
+    "fmt": "{}",
+    "out": "94"
+  },
+  {
+    "colorized": true,
+    "colorterm": "truecolor",
+    "expr": "Color::BrightMagenta.to_fg_str()",
+    "fmt": "{}",
+    "out": "95"
+  },
+  {
+    "colorized": true,
+    "colorterm": "truecolor",
+    "expr": "Color::BrightCyan.to_fg_str()",
+    "fmt": "{}",
+    "out": "96"
+  },
+  {
+    "colorized": true,
+    "colorterm": "truecolor",
+    "expr": "Color::BrightWhite.to_fg_str()",
+    "fmt": "{}",
+    "out": "97"
+  },
+  {
+    "colorized": true,
+    "colorterm": "truecolor",
+    "expr": "Color::AnsiColor(0).to_fg_str()",
+    "fmt": "{}",
+    "out": "38;5;0"
+  },
+  {
+    "colorized": true,
+    "colorterm": "truecolor",
+    "expr": "Color::AnsiColor(255).to_fg_str()",
+    "fmt": "{}",
+    "out": "38;5;255"
+  },
+  {
+    "colorized": true,
+    "colorterm": "truecolor",
+    "expr": "Color::TrueColor { r: 1, g: 2, b: 3 }.to_fg_str()",
+    "fmt": "{}",
+    "out": "38;2;1;2;3"
+  },
+  {
+    "colorized": true,
+    "colorterm": "truecolor",
+    "expr": "Color::Black.to_bg_str()",
+    "fmt": "{}",
+    "out": "40"
+  },
+  {
+    "colorized": true,
+    "colorterm": "truecolor",
+    "expr": "Color::Red.to_bg_str()",
+    "fmt": "{}",
+    "out": "41"
+  },
+  {
+    "colorized": true,
+    "colorterm": "truecolor",
+    "expr": "Color::Green.to_bg_str()",
+    "fmt": "{}",
+    "out": "42"
+  },
+  {
+    "colorized": true,
+    "colorterm": "truecolor",
+    "expr": "Color::Yellow.to_bg_str()",
+    "fmt": "{}",
+    "out": "43"
+  },
+  {
+    "colorized": true,
+    "colorterm": "truecolor",
+    "expr": "Color::Blue.to_bg_str()",
+    "fmt": "{}",
+    "out": "44"
+  },
+  {
+    "colorized": true,
+    "colorterm": "truecolor",
+    "expr": "Color::Magenta.to_bg_str()",
+    "fmt": "{}",
+    "out": "45"
+  },
+  {
+    "colorized": true,
+    "colorterm": "truecolor",
+    "expr": "Color::Cyan.to_bg_str()",
+    "fmt": "{}",
+    "out": "46"
+  },
+  {
+    "colorized": true,
+    "colorterm": "truecolor",
+    "expr": "Color::White.to_bg_str()",
+    "fmt": "{}",
+    "out": "47"
+  },
+  {
+    "colorized": true,
+    "colorterm": "truecolor",
+    "expr": "Color::BrightBlack.to_bg_str()",
+    "fmt": "{}",
+    "out": "100"
+  },
+  {
+    "colorized": true,
+    "colorterm": "truecolor",
+    "expr": "Color::BrightRed.to_bg_str()",
+    "fmt": "{}",
+    "out": "101"
+  },
+  {
+    "colorized": true,
+    "colorterm": "truecolor",
+    "expr": "Color::BrightGreen.to_bg_str()",
+    "fmt": "{}",
+    "out": "102"
+  },
+  {
+    "colorized": true,
+    "colorterm": "truecolor",
+    "expr": "Color::BrightYellow.to_bg_str()",
+    "fmt": "{}",
+    "out": "103"
+  },
+  {
+    "colorized": true,
+    "colorterm": "truecolor",
+    "expr": "Color::BrightBlue.to_bg_str()",
+    "fmt": "{}",
+    "out": "104"
+  },
+  {
+    "colorized": true,
+    "colorterm": "truecolor",
+    "expr": "Color::BrightMagenta.to_bg_str()",
+    "fmt": "{}",
+    "out": "105"
+  },
+  {
+    "colorized": true,
+    "colorterm": "truecolor",
+    "expr": "Color::BrightCyan.to_bg_str()",
+    "fmt": "{}",
+    "out": "106"
+  },
+  {
+    "colorized": true,
+    "colorterm": "truecolor",
+    "expr": "Color::BrightWhite.to_bg_str()",
+    "fmt": "{}",
+    "out": "107"
+  },
+  {
+    "colorized": true,
+    "colorterm": "truecolor",
+    "expr": "Color::AnsiColor(0).to_bg_str()",
+    "fmt": "{}",
+    "out": "48;5;0"
+  },
+  {
+    "colorized": true,
+    "colorterm": "truecolor",
+    "expr": "Color::AnsiColor(255).to_bg_str()",
+    "fmt": "{}",
+    "out": "48;5;255"
+  },
+  {
+    "colorized": true,
+    "colorterm": "truecolor",
+    "expr": "Color::TrueColor { r: 1, g: 2, b: 3 }.to_bg_str()",
+    "fmt": "{}",
+    "out": "48;2;1;2;3"
+  },
+  {
+    "colorized": false,
+    "colorterm": "truecolor",
+    "expr": "Color::Red.to_fg_str()",
+    "fmt": "{}",
+    "out": "31"
+  },
+  {
+    "colorized": false,
+    "colorterm": "truecolor",
+    "expr": "Color::TrueColor { r: 255, g: 0, b: 0 }.to_bg_str()",
+    "fmt": "{}",
+    "out": "48;2;255;0;0"
+  },
+  {
+    "colorized": true,
+    "colorterm": "truecolor",
+    "expr": "Color::Red.to_fg_str()",
+    "fmt": "{:?}",
+    "out": "\"31\""
+  },
+  {
+    "colorized": true,
+    "colorterm": "truecolor",
+    "expr": "Color::TrueColor { r: 1, g: 2, b: 3 }.to_bg_str()",
+    "fmt": "{:?}",
+    "out": "\"48;2;1;2;3\""
+  },
+  {
+    "colorized": true,
+    "colorterm": null,
+    "expr": "Color::TrueColor { r: 1, g: 2, b: 3 }.to_fg_str()",
+    "fmt": "{}",
+    "out": "30"
+  },
+  {
+    "colorized": true,
+    "colorterm": null,
+    "expr": "Color::TrueColor { r: 1, g: 2, b: 3 }.to_bg_str()",
+    "fmt": "{}",
+    "out": "40"
+  },
+  {
+    "colorized": true,
+    "colorterm": null,
+    "expr": "Color::AnsiColor(77).to_fg_str()",
+    "fmt": "{}",
+    "out": "38;5;77"
+  },
+  {
+    "colorized": true,
+    "colorterm": null,
+    "expr": "\"t\".truecolor(0, 0, 0)",
+    "fmt": "{}",
+    "out": "\u001b[30mt\u001b[0m"
+  },
+  {
+    "colorized": true,
+    "colorterm": null,
+    "expr": "\"t\".truecolor(205, 0, 0)",
+    "fmt": "{}",
+    "out": "\u001b[31mt\u001b[0m"
+  },
+  {
+    "colorized": true,
+    "colorterm": null,
+    "expr": "\"t\".truecolor(0, 205, 0)",
+    "fmt": "{}",
+    "out": "\u001b[32mt\u001b[0m"
+  },
+  {
+    "colorized": true,
+    "colorterm": null,
+    "expr": "\"t\".truecolor(205, 205, 0)",
+    "fmt": "{}",
+    "out": "\u001b[33mt\u001b[0m"
+  },
+  {
+    "colorized": true,
+    "colorterm": null,
+    "expr": "\"t\".truecolor(0, 0, 238)",
+    "fmt": "{}",
+    "out": "\u001b[34mt\u001b[0m"
+  },
+  {
+    "colorized": true,
+    "colorterm": null,
+    "expr": "\"t\".truecolor(205, 0, 205)",
+    "fmt": "{}",
+    "out": "\u001b[35mt\u001b[0m"
+  },
+  {
+    "colorized": true,
+    "colorterm": null,
+    "expr": "\"t\".truecolor(0, 205, 205)",
+    "fmt": "{}",
+    "out": "\u001b[36mt\u001b[0m"
+  },
+  {
+    "colorized": true,
+    "colorterm": null,
+    "expr": "\"t\".truecolor(229, 229, 229)",
+    "fmt": "{}",
+    "out": "\u001b[37mt\u001b[0m"
+  },
+  {
+    "colorized": true,
+    "colorterm": null,
+    "expr": "\"t\".truecolor(127, 127, 127)",
+    "fmt": "{}",
+    "out": "\u001b[90mt\u001b[0m"
+  },
+  {
+    "colorized": true,
+    "colorterm": null,
+    "expr": "\"t\".truecolor(255, 0, 0)",
+    "fmt": "{}",
+    "out": "\u001b[91mt\u001b[0m"
+  },
+  {
+    "colorized": true,
+    "colorterm": null,
+    "expr": "\"t\".truecolor(0, 255, 0)",
+    "fmt": "{}",
+    "out": "\u001b[92mt\u001b[0m"
+  },
+  {
+    "colorized": true,
+    "colorterm": null,
+    "expr": "\"t\".truecolor(255, 255, 0)",
+    "fmt": "{}",
+    "out": "\u001b[93mt\u001b[0m"
+  },
+  {
+    "colorized": true,
+    "colorterm": null,
+    "expr": "\"t\".truecolor(92, 92, 255)",
+    "fmt": "{}",
+    "out": "\u001b[94mt\u001b[0m"
+  },
+  {
+    "colorized": true,
+    "colorterm": null,
+    "expr": "\"t\".truecolor(255, 0, 255)",
+    "fmt": "{}",
+    "out": "\u001b[95mt\u001b[0m"
+  },
+  {
+    "colorized": true,
+    "colorterm": null,
+    "expr": "\"t\".truecolor(0, 255, 255)",
+    "fmt": "{}",
+    "out": "\u001b[96mt\u001b[0m"
+  },
+  {
+    "colorized": true,
+    "colorterm": null,
+    "expr": "\"t\".truecolor(255, 255, 255)",
+    "fmt": "{}",
+    "out": "\u001b[97mt\u001b[0m"
+  },
+  {
+    "colorized": true,
+    "colorterm": null,
+    "expr": "\"t\".truecolor(0, 0, 255)",
+    "fmt": "{}",
+    "out": "\u001b[34mt\u001b[0m"
+  },
+  {
+    "colorized": true,
+    "colorterm": null,
+    "expr": "\"t\".truecolor(0, 0, 119)",
+    "fmt": "{}",
+    "out": "\u001b[30mt\u001b[0m"
+  },
+  {
+    "colorized": true,
+    "colorterm": null,
+    "expr": "\"t\".truecolor(0, 0, 120)",
+    "fmt": "{}",
+    "out": "\u001b[34mt\u001b[0m"
+  },
+  {
+    "colorized": true,
+    "colorterm": null,
+    "expr": "\"t\".truecolor(128, 128, 128)",
+    "fmt": "{}",
+    "out": "\u001b[90mt\u001b[0m"
+  },
+  {
+    "colorized": true,
+    "colorterm": null,
+    "expr": "\"t\".truecolor(0, 87, 183)",
+    "fmt": "{}",
+    "out": "\u001b[34mt\u001b[0m"
+  },
+  {
+    "colorized": true,
+    "colorterm": null,
+    "expr": "\"t\".truecolor(255, 221, 0)",
+    "fmt": "{}",
+    "out": "\u001b[93mt\u001b[0m"
+  },
+  {
+    "colorized": true,
+    "colorterm": null,
+    "expr": "\"t\".truecolor(100, 50, 25)",
+    "fmt": "{}",
+    "out": "\u001b[30mt\u001b[0m"
+  },
+  {
+    "colorized": true,
+    "colorterm": null,
+    "expr": "\"t\".truecolor(64, 64, 64)",
+    "fmt": "{}",
+    "out": "\u001b[90mt\u001b[0m"
+  },
+  {
+    "colorized": true,
+    "colorterm": null,
+    "expr": "\"t\".truecolor(63, 64, 64)",
+    "fmt": "{}",
+    "out": "\u001b[90mt\u001b[0m"
+  },
+  {
+    "colorized": true,
+    "colorterm": null,
+    "expr": "\"t\".truecolor(200, 100, 150)",
+    "fmt": "{}",
+    "out": "\u001b[90mt\u001b[0m"
+  },
+  {
+    "colorized": true,
+    "colorterm": null,
+    "expr": "\"t\".on_truecolor(0, 0, 0)",
+    "fmt": "{}",
+    "out": "\u001b[40mt\u001b[0m"
+  },
+  {
+    "colorized": true,
+    "colorterm": null,
+    "expr": "\"t\".on_truecolor(255, 255, 255)",
+    "fmt": "{}",
+    "out": "\u001b[107mt\u001b[0m"
+  },
+  {
+    "colorized": true,
+    "colorterm": null,
+    "expr": "\"t\".on_truecolor(0, 0, 255)",
+    "fmt": "{}",
+    "out": "\u001b[44mt\u001b[0m"
+  },
+  {
+    "colorized": true,
+    "colorterm": null,
+    "expr": "\"t\".on_truecolor(128, 0, 0)",
+    "fmt": "{}",
+    "out": "\u001b[41mt\u001b[0m"
+  },
+  {
+    "colorized": true,
+    "colorterm": null,
+    "expr": "\"t\".on_truecolor(10, 200, 10)",
+    "fmt": "{}",
+    "out": "\u001b[42mt\u001b[0m"
+  },
+  {
+    "colorized": true,
+    "colorterm": null,
+    "expr": "\"t\".custom_color((1, 1, 1)).on_custom_color((250, 250, 250))",
+    "fmt": "{}",
+    "out": "\u001b[107;30mt\u001b[0m"
+  },
+  {
+    "colorized": true,
+    "colorterm": null,
+    "expr": "\"t\".color(\"#0057B7\")",
+    "fmt": "{}",
+    "out": "\u001b[34mt\u001b[0m"
+  },
+  {
+    "colorized": true,
+    "colorterm": null,
+    "expr": "\"t\".on_color(\"#fd0\")",
+    "fmt": "{}",
+    "out": "\u001b[103mt\u001b[0m"
+  },
+  {
+    "colorized": true,
+    "colorterm": null,
+    "expr": "\"t\".ansi_color(77)",
+    "fmt": "{}",
+    "out": "\u001b[38;5;77mt\u001b[0m"
+  },
+  {
+    "colorized": true,
+    "colorterm": null,
+    "expr": "\"t\".on_ansi_color(77)",
+    "fmt": "{}",
+    "out": "\u001b[48;5;77mt\u001b[0m"
+  },
+  {
+    "colorized": true,
+    "colorterm": null,
+    "expr": "\"t\".truecolor(1, 2, 3).bold().on_red()",
+    "fmt": "{}",
+    "out": "\u001b[1;41;30mt\u001b[0m"
+  },
+  {
+    "colorized": true,
+    "colorterm": "24bit",
+    "expr": "\"t\".truecolor(1, 2, 3)",
+    "fmt": "{}",
+    "out": "\u001b[38;2;1;2;3mt\u001b[0m"
+  },
+  {
+    "colorized": true,
+    "colorterm": "TRUECOLOR",
+    "expr": "\"t\".truecolor(1, 2, 3)",
+    "fmt": "{}",
+    "out": "\u001b[30mt\u001b[0m"
+  },
+  {
+    "colorized": true,
+    "colorterm": "24BIT",
+    "expr": "\"t\".truecolor(1, 2, 3)",
+    "fmt": "{}",
+    "out": "\u001b[30mt\u001b[0m"
+  },
+  {
+    "colorized": true,
+    "colorterm": "1",
+    "expr": "\"t\".truecolor(1, 2, 3)",
+    "fmt": "{}",
+    "out": "\u001b[30mt\u001b[0m"
+  },
+  {
+    "colorized": true,
+    "colorterm": "",
+    "expr": "\"t\".truecolor(1, 2, 3)",
+    "fmt": "{}",
+    "out": "\u001b[30mt\u001b[0m"
+  },
+  {
+    "colorized": true,
+    "colorterm": "truecolor ",
+    "expr": "\"t\".truecolor(1, 2, 3)",
+    "fmt": "{}",
+    "out": "\u001b[30mt\u001b[0m"
+  },
+  {
+    "colorized": true,
+    "colorterm": "truecolor",
+    "expr": "{\n    std::env::set_var(\"CLICOLOR_FORCE\", \"1\");\n    std::env::remove_var(\"NO_COLOR\"); std::env::remove_var(\"CLICOLOR\");\n    ShouldColorize::from_env().should_colorize()\n}",
+    "fmt": "{}",
+    "out": "true"
+  },
+  {
+    "colorized": true,
+    "colorterm": "truecolor",
+    "expr": "{\n    std::env::set_var(\"CLICOLOR_FORCE\", \"\");\n    std::env::set_var(\"NO_COLOR\", \"1\"); std::env::set_var(\"CLICOLOR\", \"0\");\n    ShouldColorize::from_env().should_colorize()\n}",
+    "fmt": "{}",
+    "out": "true"
+  },
+  {
+    "colorized": true,
+    "colorterm": "truecolor",
+    "expr": "{\n    std::env::set_var(\"CLICOLOR_FORCE\", \"false\");\n    std::env::remove_var(\"NO_COLOR\"); std::env::remove_var(\"CLICOLOR\");\n    ShouldColorize::from_env().should_colorize()\n}",
+    "fmt": "{}",
+    "out": "true"
+  },
+  {
+    "colorized": true,
+    "colorterm": "truecolor",
+    "expr": "{\n    std::env::set_var(\"CLICOLOR_FORCE\", \"0\");\n    std::env::set_var(\"NO_COLOR\", \"1\"); std::env::remove_var(\"CLICOLOR\");\n    ShouldColorize::from_env().should_colorize()\n}",
+    "fmt": "{}",
+    "out": "false"
+  },
+  {
+    "colorized": true,
+    "colorterm": "truecolor",
+    "expr": "{\n    std::env::remove_var(\"CLICOLOR_FORCE\"); std::env::set_var(\"NO_COLOR\", \"\");\n    std::env::remove_var(\"CLICOLOR\");\n    ShouldColorize::from_env().should_colorize()\n}",
+    "fmt": "{}",
+    "out": "false"
+  },
+  {
+    "colorized": true,
+    "colorterm": "truecolor",
+    "expr": "{\n    std::env::remove_var(\"CLICOLOR_FORCE\");\n    std::env::set_var(\"NO_COLOR\", \"0\"); std::env::set_var(\"CLICOLOR\", \"1\");\n    ShouldColorize::from_env().should_colorize()\n}",
+    "fmt": "{}",
+    "out": "false"
+  },
+  {
+    "colorized": true,
+    "colorterm": "truecolor",
+    "expr": "{\n    std::env::remove_var(\"CLICOLOR_FORCE\"); std::env::remove_var(\"NO_COLOR\");\n    std::env::set_var(\"CLICOLOR\", \"0\");\n    ShouldColorize::from_env().should_colorize()\n}",
+    "fmt": "{}",
+    "out": "false"
+  },
+  {
+    "colorized": true,
+    "colorterm": "truecolor",
+    "expr": "{\n    std::env::set_var(\"CLICOLOR_FORCE\", \"0\");\n    std::env::remove_var(\"NO_COLOR\"); std::env::set_var(\"CLICOLOR\", \"0\");\n    ShouldColorize::from_env().should_colorize()\n}",
+    "fmt": "{}",
+    "out": "false"
+  },
+  {
+    "colorized": true,
+    "colorterm": "truecolor",
+    "expr": "ShouldColorize::default().should_colorize()",
+    "fmt": "{}",
+    "out": "true"
+  },
+  {
+    "colorized": true,
+    "colorterm": "truecolor",
+    "expr": "{\n    let s = ShouldColorize::default(); s.set_override(false);\n    s.should_colorize()\n}",
+    "fmt": "{}",
+    "out": "false"
+  },
+  {
+    "colorized": true,
+    "colorterm": "truecolor",
+    "expr": "{\n    let s = ShouldColorize::default(); s.set_override(false);\n    s.unset_override(); s.should_colorize()\n}",
+    "fmt": "{}",
+    "out": "true"
+  },
+  {
+    "colorized": true,
+    "colorterm": "truecolor",
+    "expr": "{\n    std::env::remove_var(\"CLICOLOR_FORCE\");\n    std::env::set_var(\"NO_COLOR\", \"1\"); let s = ShouldColorize::from_env();\n    s.set_override(true); s.should_colorize()\n}",
+    "fmt": "{}",
+    "out": "true"
+  },
+  {
+    "colorized": true,
+    "colorterm": "truecolor",
+    "expr": "{\n    std::env::remove_var(\"CLICOLOR_FORCE\");\n    std::env::set_var(\"NO_COLOR\", \"1\"); let s = ShouldColorize::from_env();\n    s.set_override(true); s.unset_override(); s.should_colorize()\n}",
+    "fmt": "{}",
+    "out": "false"
+  },
+  {
+    "colorized": true,
+    "colorterm": "truecolor",
+    "expr": "{\n    colored::control::set_override(false);\n    colored::control::SHOULD_COLORIZE.should_colorize()\n}",
+    "fmt": "{}",
+    "out": "false"
+  },
+  {
+    "colorized": true,
+    "colorterm": "truecolor",
+    "expr": "{\n    colored::control::SHOULD_COLORIZE.set_override(true);\n    colored::control::SHOULD_COLORIZE.should_colorize()\n}",
+    "fmt": "{}",
+    "out": "true"
+  },
+  {
+    "colorized": true,
+    "colorterm": "truecolor",
+    "expr": "{ colored::control::set_override(false); format!(\"{}\", \"z\".red()) }",
+    "fmt": "{}",
+    "out": "z"
+  },
+  {
+    "colorized": true,
+    "colorterm": "truecolor",
+    "expr": "{ colored::control::set_override(true); format!(\"{}\", \"z\".red()) }",
+    "fmt": "{}",
+    "out": "\u001b[31mz\u001b[0m"
+  },
+  {
+    "colorized": true,
+    "colorterm": "truecolor",
+    "expr": "\"x\".repeat(300).red()",
+    "fmt": "{}",
+    "out": "\u001b[31mxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxx\u001b[0m"
+  },
+  {
+    "colorized": false,
+    "colorterm": "truecolor",
+    "expr": "\"x\".repeat(300).red()",
+    "fmt": "{}",
+    "out": "xxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxx"
+  },
+  {
+    "colorized": true,
+    "colorterm": "truecolor",
+    "expr": "\"ab\".repeat(50).on_blue().bold()",
+    "fmt": "{}",
+    "out": "\u001b[1;44mabababababababababababababababababababababababababababababababababababababababababababababababababab\u001b[0m"
+  },
+  {
+    "colorized": false,
+    "colorterm": "truecolor",
+    "expr": "\"ab\".repeat(50).on_blue().bold()",
+    "fmt": "{}",
+    "out": "abababababababababababababababababababababababababababababababababababababababababababababababababab"
+  },
+  {
+    "colorized": true,
+    "colorterm": "truecolor",
+    "expr": "\"x\".repeat(40).red()",
+    "fmt": "{:.5}",
+    "out": "\u001b[31mxxxxx\u001b[0m"
+  },
+  {
+    "colorized": false,
+    "colorterm": "truecolor",
+    "expr": "\"x\".repeat(40).red()",
+    "fmt": "{:.5}",
+    "out": "xxxxx"
+  },
+  {
+    "colorized": true,
+    "colorterm": "truecolor",
+    "expr": "\"x\".repeat(40).red()",
+    "fmt": "{:>45}",
+    "out": "\u001b[31m     xxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxx\u001b[0m"
+  },
+  {
+    "colorized": false,
+    "colorterm": "truecolor",
+    "expr": "\"x\".repeat(40).red()",
+    "fmt": "{:>45}",
+    "out": "     xxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxx"
+  }
+]
