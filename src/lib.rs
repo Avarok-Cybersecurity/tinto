@@ -6,6 +6,7 @@
 //!
 //! ```
 //! use tinto::*;
+//! # if cfg!(feature = "no-color") { return; }
 //!
 //! control::set_override(true);
 //! assert_eq!("warning".yellow().bold().to_string(), "\x1b[1;33mwarning\x1b[0m");
