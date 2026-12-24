@@ -67,7 +67,7 @@ pre-reserved String:
 | Display `"hello".red()` with colour off | 9.1 |
 | build `"hello".red().on_blue().bold()` | 15.2 |
 
-A separate vetting run (in REFRESH.md, fat LTO) measured 200.5 ns and 13 allocations for build
+A separate vetting run (fat LTO) measured 200.5 ns and 13 allocations for build
 + format of `"hello".red().bold().on_blue()`.
 
 ## Behaviour that limits optimisation (must be kept)
