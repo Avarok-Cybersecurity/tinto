@@ -79,18 +79,25 @@ fn formatting_does_not_allocate() {
     );
     assert_eq!(allocations(|s| write!(s, "{long}")), 0, "4 KiB input");
 
-    assert_eq!(
-        allocations(|s| write!(s, "{fallback}")),
-        0,
-        "TrueColor, COLORTERM unset"
-    );
-    // A set COLORTERM costs the one allocation std::env::var makes for its value.
-    std::env::set_var("COLORTERM", "truecolor");
-    assert_eq!(
-        allocations(|s| write!(s, "{fallback}")),
-        1,
-        "TrueColor, COLORTERM set"
-    );
+    // Reading COLORTERM goes through std::env, whose allocations are the platform's: on
+    // Windows std converts the variable name to UTF-16 in a heap buffer even when the variable
+    // is unset, so the counts below hold only elsewhere. The format path itself is covered
+    // above on every platform.
+    #[cfg(not(windows))]
+    {
+        assert_eq!(
+            allocations(|s| write!(s, "{fallback}")),
+            0,
+            "TrueColor, COLORTERM unset"
+        );
+        // A set COLORTERM costs the one allocation std::env::var makes for its value.
+        std::env::set_var("COLORTERM", "truecolor");
+        assert_eq!(
+            allocations(|s| write!(s, "{fallback}")),
+            1,
+            "TrueColor, COLORTERM set"
+        );
+    }
 
     control::set_override(false);
     assert_eq!(allocations(|s| write!(s, "{built:>20}")), 0, "colour off");

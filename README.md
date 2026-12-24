@@ -130,7 +130,8 @@ Choose owo-colors for new code that wants its API; choose tinto to keep colored'
   and snapshot tests live inside its source, which a clean-room implementation does not read, so they were not run.
   The 688-case behaviour corpus and the differential property tests against colored cover that ground instead.
 - With `COLORTERM` set, formatting a `TrueColor` value allocates once, because the standard library returns
-  environment variables as owned strings.
+  environment variables as owned strings. On Windows, reading it allocates even when it is unset (std converts
+  the name to UTF-16); every other format path allocates nothing on all three systems (`tests/alloc.rs`).
 - owo-colors beats tinto on most workloads (see above); tinto's claim is against colored.
 
 ## Compatibility
