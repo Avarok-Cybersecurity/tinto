@@ -63,9 +63,21 @@ accent minimum light 5.82:1 (glass/orb1), dark 4.84:1 (glass/orb2).
 | Phase | Gate | State | Evidence |
 |---|---|---|---|
 | 0 | mechanism + small API | green | this file |
-| 1 | licence verdict; spec before code | in progress | spec agent running |
+| 1 | licence verdict; spec before code | green | spec #1 (1c1d376) merged before the first implementation commit ec8df3a |
 | 2 | name free; contrast passes | green | above; assets/ |
+| 3 | every public item in COMPAT | green | docs/COMPAT.md + docs/compat/*.md: every item and trait impl "same" (128 items + 64 operator impls) |
+| 4 | upstream suite passes; CI green | green | colored 3.1.1 tests/ansi_term_compat.rs 27/27 + 6/6 examples byte-identical (upstream-suite run 51515796740); golden 688/688; proptest differential; zero-alloc test; 20 negative controls in docs/design/04-proof.md. PR #2 first head failed test windows-latest (COLORTERM allocation count is std's on Windows); fixed in efd5f64, whose first run passed all 16 checks |
+| 5 | headline >= 2x | green | build+format 5.11x (39.4 vs 201 ns, 1 thread), 4.87x at 4 threads, 6.66x at 16; bench/results/2026-12-24-apple-m3-max.jsonl (120 lines, load <= 7.55) |
+| 6 | check-repo.sh complete | green | "complete", 0 missing |
+| 7 | site dry run | green | PR #2 run 51515796677 (Build and gate, dry run) |
+| 8 | actionlint; tag check | green | actionlint clean; release.yml from the template; env crates-io (v* tags, no reviewer); bootstrap test 47/47 |
+| 9 | career.json | green | tbraun96/tbraun96#22 merged (stats pinned to 0b8db3d) |
+| 10 | launch | partial | repo public; PR #2 merged 0b8db3d; main CI + upstream suite green (attempt 2: attempt 1 was never started, private-repo Actions billing limit); site live (run 51517258440: deploy + verify green; /, llms.txt, sitemap.xml, robots.txt 200; markdown twin served); footer PRs in the 8 other repos; tag v0.1.0 pushed. **crates.io first publish failed**: release run 51517415311, bootstrap job, `cargo publish` got HTTP 500 Internal Server Error from crates.io (no incident listed; crate absent). Not re-run (owner rule) |
+
+## Benchmark headline (JSONL)
+`{"contender":"tinto","workload":"build_format","threads":1,"nsPerOp":39.4 median}` vs colored 201.3 median: bench/results/2026-12-24-apple-m3-max.jsonl, rows workload=build_format threads=1 (5 reps each).
 
 ## Roles
 - Spec agent: separate Opus agent (dirty side).
-- Implementer: software-refresher (clean side).
+- Implementer: software-refresher (lead) and one Opus implementation subagent (clean side); both worked from docs/spec/ only.
+- Vetting: two read-only Opus agents (no source read).
