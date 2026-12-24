@@ -67,3 +67,10 @@ fn hex_cut_inside_a_character_panics() {
         assert_eq!(parse_color(fine), Err(()), "{fine:?}");
     }
 }
+
+#[test]
+fn hex_is_cut_after_lower_casing() {
+    // U+023A is 2 bytes and lower-cases to U+2C65, 3 bytes: the 6-byte input becomes 7.
+    assert!(std::panic::catch_unwind(|| parse_color("#\u{23a}  0")).is_err());
+    assert_eq!(parse_color("#\u{23a}0"), Err(()));
+}

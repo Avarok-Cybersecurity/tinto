@@ -3,26 +3,29 @@
 use crate::tables::NAMES;
 use crate::Color;
 
-/// Parses a colour name (case-insensitive, Unicode lower-casing) or a hex colour.
+/// Parses a colour name or a hex colour, both after Unicode lower-casing of the whole input.
 ///
-/// Hex channels are cut at byte offsets, so a multi-byte character straddling a channel
-/// boundary panics like any out-of-boundary `str` slice. That panic is part of the interface
-/// being matched (docs/spec/07-edge-cases.md).
+/// Hex channels are cut at byte offsets of the lower-cased text, so a multi-byte character
+/// straddling a channel boundary panics like any out-of-boundary `str` slice. Lower-casing
+/// can change the byte length (`Ⱥ` is 2 bytes, `ⱥ` is 3). That panic is part of the interface
+/// being matched (docs/spec/07-edge-cases.md, and the oracle in tests/differential).
 pub(crate) fn parse_color(src: &str) -> Result<Color, ()> {
-    if src.starts_with('#') {
-        return parse_hex(src);
-    }
     if src.is_ascii() {
-        return NAMES
-            .iter()
-            .find(|(name, _)| name.eq_ignore_ascii_case(src))
-            .map(|&(_, color)| color)
-            .ok_or(());
+        // ASCII lower-casing keeps every byte offset and hex digits are case-insensitive,
+        // so the input can be used as it is.
+        return parse_lowercase(src, |name| name.eq_ignore_ascii_case(src));
     }
     let lower = src.to_lowercase();
+    parse_lowercase(&lower, |name| name == lower)
+}
+
+fn parse_lowercase(lower: &str, is_name: impl Fn(&str) -> bool) -> Result<Color, ()> {
+    if lower.starts_with('#') {
+        return parse_hex(lower);
+    }
     NAMES
         .iter()
-        .find(|(name, _)| *name == lower)
+        .find(|(name, _)| is_name(name))
         .map(|&(_, color)| color)
         .ok_or(())
 }
