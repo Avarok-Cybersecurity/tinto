@@ -7,6 +7,9 @@ use crate::{Color, Styles};
 /// One of the sixteen basic colours: its SGR codes and its reference RGB. Indexed by
 /// [`Color::basic_index`].
 pub(crate) struct Basic {
+    // Read only by the compile-time order check below, which rustc before 1.8x does not
+    // count as a use.
+    #[allow(dead_code)]
     pub color: Color,
     pub fg: &'static str,
     pub bg: &'static str,
