@@ -1,6 +1,6 @@
 {
   "generated": "Generated from city.yaml in https://github.com/Avarok-Cybersecurity/avarok-map. Do not edit; open a pull request there.",
-  "generated_from": "bb4caf1c5529cec5c02b4af560e28f649f3e5d39",
+  "generated_from": "c13c9f51a757a20c969df9d59c7add398379e9d7",
   "identity": {
     "category": {
       "id": "copyleft",
@@ -104,6 +104,13 @@
       "tagline": "geohashes for Python"
     },
     {
+      "headline": "3.14× faster than inferno 0.12.8 from perf output to the finished flame graph, with identical output",
+      "id": "flintstack",
+      "name": "flintstack",
+      "site": "https://flintstack.avarok.net",
+      "tagline": "flame graphs"
+    },
+    {
       "headline": "LLM inference engine in pure Rust and CUDA, with an OpenAI-compatible server",
       "id": "atlas",
       "name": "atlas",
@@ -200,24 +207,24 @@
     {
       "benchmark": {
         "headline": "5.11× faster building and formatting on one thread; 6.64× faster formatting a built value",
-        "source": "https://github.com/Avarok-Cybersecurity/tinto/blob/ae26ea9e4b2fc0a00d26f13c103c65483b8726e6/README.md"
+        "source": "https://github.com/Avarok-Cybersecurity/tinto/blob/d041ea607db707e3538005f69354161832fb2ffc/README.md"
       },
       "license": "MPL-2.0",
       "name": "colored",
       "reasons_obsoleted": [
         {
           "kind": "license",
-          "source": "https://github.com/Avarok-Cybersecurity/tinto/blob/ae26ea9e4b2fc0a00d26f13c103c65483b8726e6/README.md",
+          "source": "https://github.com/Avarok-Cybersecurity/tinto/blob/d041ea607db707e3538005f69354161832fb2ffc/README.md",
           "text": "MIT OR Apache-2.0; colored is MPL-2.0"
         },
         {
           "kind": "speed",
-          "source": "https://github.com/Avarok-Cybersecurity/tinto/blob/ae26ea9e4b2fc0a00d26f13c103c65483b8726e6/README.md",
+          "source": "https://github.com/Avarok-Cybersecurity/tinto/blob/d041ea607db707e3538005f69354161832fb2ffc/README.md",
           "text": "5.11× faster than colored 3.1.1 on one thread"
         },
         {
           "kind": "api-compat",
-          "source": "https://github.com/Avarok-Cybersecurity/tinto/blob/ae26ea9e4b2fc0a00d26f13c103c65483b8726e6/README.md",
+          "source": "https://github.com/Avarok-Cybersecurity/tinto/blob/d041ea607db707e3538005f69354161832fb2ffc/README.md",
           "text": "A drop-in replacement: colored's integration test and examples pass unmodified"
         }
       ],
