@@ -26,7 +26,7 @@ API. Every item and trait impl row is **same**.
 One line in `Cargo.toml`, with no change to the code:
 
 ```toml
-colored = { package = "tinto", version = "0.1" }
+colored = { package = "tinto", version = "=0.1.0" }
 ```
 
 or depend on `tinto` and alias it once: `use tinto as colored;`.

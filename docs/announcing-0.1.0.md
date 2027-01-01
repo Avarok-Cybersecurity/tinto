@@ -44,7 +44,7 @@ Change one line in Cargo.toml. No `use` line or call site has to change:
 ```diff
  [dependencies]
 - colored = "3"
-+ colored = { package = "tinto", version = "0.1" }
++ colored = { package = "tinto", version = "=0.1.0" }
 ```
 
 `use colored::*;` keeps working. Or depend on `tinto` and change the imports to `use tinto::*;`.

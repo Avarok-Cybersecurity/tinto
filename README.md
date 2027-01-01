@@ -48,7 +48,7 @@ number is in the table below and in the raw JSON lines.
 
 ```toml
 [dependencies]
-tinto = "0.1"
+tinto = "=0.1.0"
 ```
 
 ```rust
@@ -73,9 +73,10 @@ Rename the dependency; no source change:
 ```diff
  [dependencies]
 - colored = "3"
-+ colored = { package = "tinto", version = "0.1" }
++ colored = { package = "tinto", version = "=0.1.0" }
 ```
 
+The pin is exact, so no later version reaches you before you choose it.
 Or switch the imports: `use colored::*;` becomes `use tinto::*;`. The `no-color` feature exists with the same meaning.
 Item-by-item status, all "same": [docs/COMPAT.md](docs/COMPAT.md).
 
@@ -111,11 +112,11 @@ Machine: Apple M3 Max, 16 cores, 64 GB, Darwin 27.2.0 arm64, rustc 1.100.1 (20dd
 
 ### How it compares
 
-| crate | version measured | API | licence | how it formats |
-|---|---|---|---|---|
-| **tinto** | 0.1.0 | colored 3.1 | MIT OR Apache-2.0 | stack-buffer prefix, input written in place, no allocation |
-| colored | 3.1.1 | colored 3.1 | MPL-2.0 | builds the escape sequence in heap strings on every format |
-| owo-colors | 4.4.2 | its own (`OwoColorize`) | MIT | zero-cost wrappers; no run-time colour decision, no reset re-arming |
+| crate | version measured | API | licence | how it formats | [dependencies](docs/DEPENDENCIES.md), all levels |
+|---|---|---|---|---|---:|
+| **tinto** | 0.1.0 | colored 3.1 | MIT OR Apache-2.0 | stack-buffer prefix, input written in place, no allocation | 0 |
+| colored | 3.1.1 | colored 3.1 | MPL-2.0 | builds the escape sequence in heap strings on every format | 0 |
+| owo-colors | 4.4.2 | its own (`OwoColorize`) | MIT | zero-cost wrappers; no run-time colour decision, no reset re-arming | 0 |
 
 owo-colors is faster than tinto on most rows above. It does less work: it never decides at run time whether to colour,
 does not re-arm a nested reset, and does not copy the input into a `String` as colored's public `input` field requires.
