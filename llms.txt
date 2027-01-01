@@ -19,7 +19,7 @@ Rust: 1.80 or newer; Linux, macOS, Windows, wasm32-unknown-unknown
 Rename the dependency; no source change.
 
     [dependencies]
-    colored = { package = "tinto", version = "0.1" }   # was colored = "3"
+    colored = { package = "tinto", version = "=0.1.0" }   # was colored = "3"
 
 Differences a caller can notice: none (docs/COMPAT.md lists every item as "same").
 

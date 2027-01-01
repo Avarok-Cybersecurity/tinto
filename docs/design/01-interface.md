@@ -15,7 +15,7 @@ tinto
 └── customcolors: CustomColor
 ```
 
-`colored = { package = "tinto", version = "0.1" }` in `Cargo.toml` is the whole migration:
+`colored = { package = "tinto", version = "=0.1.0" }` in `Cargo.toml` is the whole migration:
 `use colored::*;` then resolves to tinto. The upstream-suite job does exactly this with
 colored's own test file.
 

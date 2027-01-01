@@ -17,7 +17,7 @@
 //! ```
 //!
 //! To switch from `colored` without touching the code, rename the dependency:
-//! `colored = { package = "tinto", version = "0.1" }`.
+//! `colored = { package = "tinto", version = "=0.1.0" }`.
 //!
 //! # When colour is written
 //!
