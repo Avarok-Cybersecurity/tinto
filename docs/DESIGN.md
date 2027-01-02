@@ -35,3 +35,14 @@ only when a `TrueColor` is present, because only then can it change the output.
 - Files ≤ 250 lines (`scripts/guards.sh`); no test-only code in `src/`.
 - `#![deny(unsafe_code)]` at the crate root; the only `unsafe` is the Windows console-mode
   call behind `control::set_virtual_terminal`, isolated in `src/windows.rs`.
+
+## Fuzzing
+
+The targets in `fuzz/` run for two minutes each on every pull request and push and for half an hour each every week
+(`.github/workflows/fuzz.yml`), with overflow checks. Both compare with colored 3.1.1, run as a black box:
+
+- `display`: any text, any sequence of up to six calls, any width and precision, colour on and off.
+- `names`: any text read as a colour name or a hex colour.
+
+Not covered: hex colours cut inside a letter, where both crates panic (`tests/differential/parse.rs` compares the panics);
+the environment variables (`src/env_tests.rs`); and the console call on Windows.
