@@ -1,0 +1,34 @@
+[package]
+name = "tinto-fuzz"
+version = "0.0.0"
+edition = "2021"
+publish = false
+license = "MIT OR Apache-2.0"
+
+[package.metadata]
+cargo-fuzz = true
+
+[dependencies]
+tinto = { path = ".." }
+arbitrary = "1"
+# The original, run as a black box and compared with; never part of a build of tinto.
+colored = "=3.1.1"
+libfuzzer-sys = "=0.4.13"
+
+# Not a member of the parent workspace: nothing here reaches a user's lock file.
+[workspace]
+members = ["."]
+
+[[bin]]
+name = "display"
+path = "fuzz_targets/display.rs"
+test = false
+doc = false
+bench = false
+
+[[bin]]
+name = "names"
+path = "fuzz_targets/names.rs"
+test = false
+doc = false
+bench = false
